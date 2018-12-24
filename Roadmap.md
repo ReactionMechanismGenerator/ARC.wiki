@@ -25,6 +25,7 @@
 23. TS's and rotor scans: when does a rotor invalidate a TS?
 24. Solve Eqw status on server
 25. Optional: don't use a rotor above a certain barrier height (10 kcal/mol by default)
+26. Organize project output folder: each species should have a visualization file, its YAML, a .xyz file, an image, also add a general Arkane suppInfo file
 
 ### Add Unit tests
 symmetry, optical isomers, vibrational displacements for neg freq, change dihedral, 
