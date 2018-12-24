@@ -24,6 +24,7 @@
 22. Don't crush ARC if a species fails
 23. TS's and rotor scans: when does a rotor invalidate a TS?
 24. Solve Eqw status on server
+25. Optional: don't use a rotor above a certain barrier height (10 kcal/mol by default)
 
 ### Add Unit tests
 symmetry, optical isomers, vibrational displacements for neg freq, change dihedral, 
