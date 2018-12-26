@@ -1,7 +1,6 @@
 ### Features to be added:
 
 1. mongodb (https://github.com/PACChem/QTC/blob/master/qtc/dbtools.py)
-2. Py3 proof (import from `__future__`)
 3. Reactions, with provided TS xyz guess at first (inc. IRC)
 4. GSM, FSM, SSM, AutoTST, QST2, kinbot, etc.
 5. EStokTP
