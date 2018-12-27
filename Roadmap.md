@@ -5,7 +5,7 @@
 4. GSM, FSM, SSM, AutoTST, QST2, kinbot, etc.
 5. EStokTP
 6. MRCI (Automated Selection of Active Orbital Spaces: https://pubs.acs.org/doi/10.1021/acs.jctc.6b00156)
-8. **Run locally**
+8. **Run locally** (on a server)
 9. trsh rmg server
 10. job list (Colin)
 11. check and report spin contamination (in molpro, this is in the output.log file(!) as "Spin contamination <S**2-Sz**2-Sz>     0.00000000")
