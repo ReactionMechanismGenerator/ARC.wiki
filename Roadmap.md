@@ -28,6 +28,7 @@
 28. output citations of all relevant external code used per species/rxn
 29. test external symmetry and optical isomers (RDkit has 'FindMolChiralCenters' and rdkit.Chem.rdmolops.AssignAtomChiralTagsFromStructure, rdkit.Chem.rdmolops.AssignStereochemistry)
 30. Add NWChem and Orca support
+31. Clean ssh.py from pahros & rmg, leave only server_soft
 
 ### Add Unit tests
 symmetry, optical isomers, vibrational displacements for neg freq, change dihedral, 
