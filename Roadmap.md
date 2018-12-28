@@ -4,7 +4,7 @@
 1. mongodb (https://github.com/PACChem/QTC/blob/master/qtc/dbtools.py)
 5. EStokTP
 13. isomorphism check for final conformer
-14. YAML
+14. YAML (dump & read)
 17. create RMG libraries at the end of the job
 18. enable users to use self-made Atom Energy corrections for Arkane
 19. Auto AEC (calc an entire bd on a certain level, then fit AEC)
