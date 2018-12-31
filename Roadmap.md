@@ -15,11 +15,12 @@
 26. **Organize project output folder**: each species should have a visualization file, its YAML, a .xyz file, an image, also add a general Arkane suppInfo file
 27. Auto calc L-J coefficients using 1DMin
 28. output citations of all relevant external code used per species/rxn
-29. Use Mark Paynes' BAC implementation
 
 ### Thermo
 1. **Output H298 and S298 for RMG's best estimate and plot for each species**
-16. Benchmark thermo
+2. Benchmark thermo
+3. Use Mark Paynes' BAC implementation
+4. Report rotor symmetry from Arkane
 
 ### Reactions
 1. Reactions, with provided TS xyz guess at first (inc. IRC)
