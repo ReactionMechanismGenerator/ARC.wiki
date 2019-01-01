@@ -24,8 +24,9 @@
 
 ### Reactions
 1. Reactions, with provided TS xyz guess at first (inc. IRC)
-4. GSM, FSM, SSM, AutoTST, QST2, kinbot, etc.
-23. TS's and rotor scans: when does a rotor invalidate a TS?
+2. GSM, FSM, SSM, AutoTST, QST2, kinbot, etc.
+3. TS's and rotor scans: when does a rotor invalidate a TS?
+4. Barrierless
 
 ### ESS
 1. MRCI (Automated Selection of Active Orbital Spaces: https://pubs.acs.org/doi/10.1021/acs.jctc.6b00156)
