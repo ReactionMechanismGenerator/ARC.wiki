@@ -16,6 +16,7 @@
 27. Auto calc L-J coefficients using 1DMin
 28. output citations of all relevant external code used per species/rxn
 29. YAML recipes for level of theories
+30. Add `trsh` from the interface
 
 ### Thermo
 1. **Output H298 and S298 for RMG's best estimate and plot for each species**
