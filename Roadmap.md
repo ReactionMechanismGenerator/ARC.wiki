@@ -29,7 +29,7 @@
 2. GSM, FSM, SSM, AutoTST, QST2, kinbot, etc.
 3. TS's and rotor scans: when does a rotor invalidate a TS?
 4. Barrierless
-5. Determine which rotors to scan in a TS
+5. Determine which rotors to scan in a TS. Mayme everything 1st degree in distance from an atom that has a large displacement for the imaginary freq shouldn't be a pivotal atom
 
 ### ESS
 1. MRCI (Automated Selection of Active Orbital Spaces: https://pubs.acs.org/doi/10.1021/acs.jctc.6b00156)
