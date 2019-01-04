@@ -37,7 +37,6 @@
 9. trsh rmg server
 10. job list (Colin)
 24. Solve Eqw status on server
-31. Clean ssh.py from pahros & rmg, leave only server_soft
 
 ### Add a functional iPy notebook test
 
