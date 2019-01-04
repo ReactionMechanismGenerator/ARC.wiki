@@ -12,7 +12,6 @@
 21. Add a restart feature
 22. **Don't crush ARC if a species fails**
 26. **Organize project output folder**: each species should have a visualization file, its YAML, a .xyz file, an image, also add a general Arkane suppInfo file
-27. Auto calc L-J coefficients using 1DMin
 28. output citations of all relevant external code used per species/rxn
 29. YAML recipes for level of theories
 
@@ -25,6 +24,9 @@
 3. TS's and rotor scans: when does a rotor invalidate a TS?
 4. Barrierless
 5. Determine which rotors to scan in a TS. Mayme everything 1st degree in distance from an atom that has a large displacement for the imaginary freq shouldn't be a pivotal atom
+
+### PDep
+1. Auto calc L-J coefficients using 1DMin
 
 ### ESS
 1. MRCI (Automated Selection of Active Orbital Spaces: https://pubs.acs.org/doi/10.1021/acs.jctc.6b00156)
