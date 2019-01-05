@@ -9,7 +9,7 @@
 18. enable users to use self-made Atom Energy corrections for Arkane
 19. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
 20. freq scale factor by the user
-21. Add a restart feature
+21. Add a restart feature using YAML
 22. **Don't crush ARC if a species fails**
 26. **Organize project output folder**: each species should have a visualization file, its YAML, a .xyz file, an image, also add a general Arkane suppInfo file
 28. output citations of all relevant external code used per species/rxn
