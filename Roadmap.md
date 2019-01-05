@@ -7,7 +7,7 @@
 14. YAML (dump & read)
 17. create RMG libraries at the end of the job
 18. enable users to use self-made Atom Energy corrections for Arkane
-19. Auto AEC (calc an entire bd on a certain level, then fit AEC)
+19. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
 20. freq scale factor by the user
 21. Add a restart feature
 22. **Don't crush ARC if a species fails**
