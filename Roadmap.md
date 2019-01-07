@@ -16,6 +16,7 @@
 26. **Organize project output folder**: each species should have a visualization file, its YAML, a .xyz file, an image, also add a general Arkane suppInfo file
 28. output citations of all relevant external code used per species/rxn
 29. YAML recipes for level of theories
+30. Another plotting form (3D xyz) instead of 3Dmol if it failes or for TSs
 
 ### Thermo
 1. Benchmark thermo
