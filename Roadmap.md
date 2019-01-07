@@ -19,6 +19,7 @@
 
 ### Thermo
 1. Benchmark thermo
+2. Ad BAC dict to species arkane input file
 
 ### Reactions
 1. Reactions, with provided TS xyz guess at first (inc. IRC)
