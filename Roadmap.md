@@ -6,7 +6,7 @@
 1. mongodb (https://github.com/PACChem/QTC/blob/master/qtc/dbtools.py)
 5. EStokTP
 13. isomorphism check for final conformer
-14. YAML (dump & read)
+14. YAML (dump & read ARCSpecies)
 17. create RMG libraries at the end of the job
 18. enable users to use self-made Atom Energy corrections for Arkane
 19. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
@@ -34,6 +34,7 @@
 2. check and report spin contamination (in molpro, this is in the output.log file(!) as "Spin contamination <S**2-Sz**2-Sz>     0.00000000")
 3. check and report T1 and leading C1 coefficient if MRCI is run
 4. Add NWChem and Orca
+5. For BAC, use NBO to determine most representative resonance structure
 
 ### Servers
 1. **Run locally** (on a server)
