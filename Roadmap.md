@@ -17,6 +17,7 @@
 28. output citations of all relevant external code used per species/rxn
 29. YAML recipes for level of theories
 30. Another plotting form (3D xyz) instead of 3Dmol if it failes or for TSs
+31. Warn and troubleshoot if the output of a job hasn't advanced for an hour. But don't troubleshoot the same job again, since it might actually be very intensive.
 
 ### Thermo
 1. Benchmark thermo
