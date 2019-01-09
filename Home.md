@@ -11,7 +11,7 @@ ARC currently supports [Gaussian](http://gaussian.com/), [QChem](http://www.q-ch
 
 ## What does ARC do?
 
-Principally ARC take 2D geometric representations of molecules (either xyz coordinates, [SMILES](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system), [adjacency list](http://reactionmechanismgenerator.github.io/RMG-Py/reference/molecule/adjlist.html?highlight=adjacency%20list), or [RMG](https://rmg.mit.edu/)'s [Species](http://reactionmechanismgenerator.github.io/RMG-Py/reference/species/species.html#rmgpy.species.Species) / [Molecule](http://reactionmechanismgenerator.github.io/RMG-Py/reference/molecule/molecule.html#rmgpy.molecule.Molecule) objects) and does the following:
+Principally ARC takes 2D geometric representations of molecules (either xyz coordinates, [SMILES](https://en.wikipedia.org/wiki/Simplified_molecular-input_line-entry_system), [adjacency list](http://reactionmechanismgenerator.github.io/RMG-Py/reference/molecule/adjlist.html?highlight=adjacency%20list), or [RMG](https://rmg.mit.edu/)'s [Species](http://reactionmechanismgenerator.github.io/RMG-Py/reference/species/species.html#rmgpy.species.Species) / [Molecule](http://reactionmechanismgenerator.github.io/RMG-Py/reference/molecule/molecule.html#rmgpy.molecule.Molecule) objects) and does the following:
 - Generates numerous 3D conformers using [RDKit](https://www.rdkit.org/) and [OpenBabel](http://openbabel.org/wiki/Main_Page) and rates them by energy using force fields.
 - Optimizes the best conformers at a low level DFT
 - Optimizes the lowest energy conformer at a high level DFT
