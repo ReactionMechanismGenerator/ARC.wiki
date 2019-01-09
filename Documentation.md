@@ -1,4 +1,3 @@
-# Documentation
 ![ARC logo](https://github.com/ReactionMechanismGenerator/ARC/blob/master/logo/ARC-logo-small.jpg)
 
 ## What is ARC?
