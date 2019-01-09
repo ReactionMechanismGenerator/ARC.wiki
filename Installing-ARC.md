@@ -8,7 +8,7 @@ Note: ARC was only tested on Linux machines ([Ubuntu 18.04.1 LTS](http://release
 
 #### 2. Install dependencies
 - Install the latest version of RMG (which has Arkane) and activate the RMG environment (usually called `rmg_env`). It is recommended to follow the [Developer installation by source using Anaconda](http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/index.html#for-developers-installation-by-source-using-anaconda-environment) instructions.
-- Install other requirements from the [requirements.txt](https://github.com/ReactionMechanismGenerator/ARC/blob/master/requirements.txt) file in ARC: `pip install -r requirements.txt`
+- Install other requirements from the [requirements.txt](https://github.com/ReactionMechanismGenerator/ARC/blob/master/requirements.txt) file in ARC after activating the RMG environment: `pip install -r requirements.txt`
 
 #### 3. Generate RSA SSH keys
 - Generate RSA SSH keys for your favorite server/s on which relevant ESS is installed. Instructions for generating RSA keys could be found [here](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2).
