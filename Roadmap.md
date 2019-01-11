@@ -18,6 +18,7 @@
 33. Don't overwrite the restart file, save it if it exists from previous runs
 34. Species.charge default value of 0
 35. if mol/smiles/adjlist is give, determine multiplicity automatically; guess 1/2 for xyz
+36. Organize project name in yaml and running directory of input file conflict...
 
 ### Thermo
 1. Benchmark thermo
