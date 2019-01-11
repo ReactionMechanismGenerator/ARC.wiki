@@ -14,6 +14,8 @@
 29. YAML recipes for level of theories
 30. Another plotting form (3D xyz) instead of 3Dmol if it fails or for TSs
 31. Warn and troubleshoot if the output of a job hasn't advanced for an hour. But don't troubleshoot the same job again, since it might actually be very intensive.
+32. Save existing log file as old, start a new log file for each run
+33. Don't overwrite the restart file, save it if it exists from previous runs
 
 ### Thermo
 1. Benchmark thermo
