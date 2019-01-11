@@ -16,6 +16,8 @@
 31. Warn and troubleshoot if the output of a job hasn't advanced for an hour. But don't troubleshoot the same job again, since it might actually be very intensive.
 32. Save existing log file as old, start a new log file for each run
 33. Don't overwrite the restart file, save it if it exists from previous runs
+34. Species.charge default value of 0
+35. if mol/smiles/adjlist is give, determine multiplicity automatically; guess 1/2 for xyz
 
 ### Thermo
 1. Benchmark thermo
