@@ -8,7 +8,7 @@
 7. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
 8. freq scale factor by the user
 9. Add a restart feature using YAML
-10. **Don't crush ARC if a species fails**
+10. Don't crush ARC if a species fails
 12. output citations of all relevant external code used per species/rxn
 13. YAML recipes for level of theories
 14. Another plotting form (3D xyz) instead of 3Dmol if it fails or for TSs
