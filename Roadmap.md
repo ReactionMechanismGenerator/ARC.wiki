@@ -5,9 +5,8 @@
 4. YAML (dump & read ARCSpecies)
 5. create RMG libraries at the end of the job
 6. enable users to use self-made Atom Energy corrections for Arkane
-7. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
 8. freq scale factor by the user
-9. Add a restart feature using YAML
+7. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
 10. Don't crush ARC if a species fails
 12. output citations of all relevant external code used per species/rxn
 13. YAML recipes for level of theories
