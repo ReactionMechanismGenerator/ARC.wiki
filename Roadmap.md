@@ -1,24 +1,25 @@
 ### General
 1. mongodb (https://github.com/PACChem/QTC/blob/master/qtc/dbtools.py)
-5. EStokTP
-13. isomorphism check for final conformer
-14. YAML (dump & read ARCSpecies)
-17. create RMG libraries at the end of the job
-18. enable users to use self-made Atom Energy corrections for Arkane
-19. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
-20. freq scale factor by the user
-21. Add a restart feature using YAML
-22. **Don't crush ARC if a species fails**
-26. **Organize project output folder**: each species should have a visualization file, its YAML, a .xyz file, an image, also add a general Arkane suppInfo file
-28. output citations of all relevant external code used per species/rxn
-29. YAML recipes for level of theories
-30. Another plotting form (3D xyz) instead of 3Dmol if it fails or for TSs
-31. Warn and troubleshoot if the output of a job hasn't advanced for an hour. But don't troubleshoot the same job again, since it might actually be very intensive.
-32. Save existing log file as old, start a new log file for each run
-33. Don't overwrite the restart file, save it if it exists from previous runs
-34. Species.charge default value of 0
-35. if mol/smiles/adjlist is give, determine multiplicity automatically; guess 1/2 for xyz
-36. Organize project name in yaml and running directory of input file conflict...
+2. EStokTP
+3. isomorphism check for final conformer
+4. YAML (dump & read ARCSpecies)
+5. create RMG libraries at the end of the job
+6. enable users to use self-made Atom Energy corrections for Arkane
+7. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
+8. freq scale factor by the user
+9. Add a restart feature using YAML
+10. **Don't crush ARC if a species fails**
+11. **Organize project output folder**: each species should have a visualization file, its YAML, a .xyz file, an image, also add a general Arkane suppInfo file
+12. output citations of all relevant external code used per species/rxn
+13. YAML recipes for level of theories
+14. Another plotting form (3D xyz) instead of 3Dmol if it fails or for TSs
+15. Warn and troubleshoot if the output of a job hasn't advanced for an hour. But don't troubleshoot the same job again, since it might actually be very intensive.
+16. Save existing log file as old, start a new log file for each run
+17. Don't overwrite the restart file, save it if it exists from previous runs
+18. Species.charge default value of 0
+19. if mol/smiles/adjlist is give, determine multiplicity automatically; guess 1/2 for xyz
+20. Organize project name in yaml and running directory of input file conflict...
+21. An info file for each species with the process it went through (troubleshooting) and final software and levels and tweaks (shift?) used, as well as S2 and T1.
 
 ### Thermo
 1. Benchmark thermo
