@@ -9,7 +9,6 @@
 8. freq scale factor by the user
 9. Add a restart feature using YAML
 10. **Don't crush ARC if a species fails**
-11. **Organize project output folder**: each species should have a visualization file, its YAML, a .xyz file, an image, also add a general Arkane suppInfo file
 12. output citations of all relevant external code used per species/rxn
 13. YAML recipes for level of theories
 14. Another plotting form (3D xyz) instead of 3Dmol if it fails or for TSs
