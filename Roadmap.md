@@ -30,6 +30,7 @@
 5. QChem FSM: http://www.q-chem.com/qchem-website/manual/qchem43_manual/sect-approx_hess.html
 6. QChem IRC: http://www.q-chem.com/qchem-website/manual/qchem44_manual/sec-IRC.html
 7. Ability to input several xyz guesses for a TS
+8. Auto-generate all H-abs conformational guesses for a TS
 
 ### PDep
 1. Auto calc L-J coefficients using 1DMin
