@@ -42,6 +42,7 @@
 3. check and report T1 and leading C1 coefficient if MRCI is run
 4. Add NWChem and Orca
 5. For BAC, use NBO to determine most representative resonance structure
+6. Memory trsh in molpro is incorrect: need to add the request diff, not reset it to the requested value. Division by 2?
 
 ### Servers
 1. **Run locally** (on a server)
