@@ -31,6 +31,7 @@
 6. QChem IRC: http://www.q-chem.com/qchem-website/manual/qchem44_manual/sec-IRC.html
 7. Ability to input/process several xyz guesses for a TS
 8. Auto-generate all H-abs conformational guesses for a TS
+9. A TS should store its source for the xyz guess, eventually show which method succeeded per rxn
 
 ### PDep
 1. Auto calc L-J coefficients using 1DMin
