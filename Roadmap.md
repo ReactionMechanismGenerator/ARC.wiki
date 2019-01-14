@@ -40,7 +40,7 @@
 1. MRCI (Automated Selection of Active Orbital Spaces: https://pubs.acs.org/doi/10.1021/acs.jctc.6b00156)
 2. check and report spin contamination (in molpro, this is in the output.log file(!) as "Spin contamination <S**2-Sz**2-Sz>     0.00000000")
 3. check and report T1 and leading C1 coefficient if MRCI is run
-4. Add NWChem and Orca
+4. Add NWChem, Orca, psi4
 5. For BAC, use NBO to determine most representative resonance structure
 6. Memory trsh in molpro is incorrect: need to add the request diff, not reset it to the requested value. Division by 2?
 
