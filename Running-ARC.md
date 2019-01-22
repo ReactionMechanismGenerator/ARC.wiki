@@ -22,7 +22,7 @@ export arc_path=$HOME'<path_to_the_ARC_folder>'
 alias arc='source activate rmg_env && python $arc_path/ARC.py input.yml'
 alias arcrestart='source activate rmg_env && python $arc_path/ARC.py restart.yml'
 ```
-then, simply typing `arc` in any folder with a valid `input.yml` file will execute ARC.
+then, simply typing `arc` in any folder with a valid input.yml file in it will execute ARC.
 
 ARC automatically creates restart files in the same format as its input files. If ARC crashes, e.g. due to connectivity issues or shutting down your machine, simply typing `arcrestart` will cause ARC to restart. In restart mode, ARC is aware of all past submitted jobs and collects their output files or waits for them to terminate if they are still running.
 
