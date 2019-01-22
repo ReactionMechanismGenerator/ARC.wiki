@@ -7,7 +7,7 @@ Note: ARC was only tested on Linux machines ([Ubuntu 18.04.1 LTS](http://release
 - Add ARC to your local path in `.bashrc`: `export PYTHONPATH=$PYTHONPATH:~/Path/to/ARC/` (make sure to change `~/Path/to/ARC/` accordingly)
 
 #### 2. Install dependencies
-- Install the latest version of RMG (which has Arkane) and activate the RMG environment (usually called `rmg_env`). It is recommended to follow the [Developer installation by source using Anaconda](http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/index.html#for-developers-installation-by-source-using-anaconda-environment) instructions.
+- Install the latest DEVELOPER version of RMG (which has Arkane) and activate the RMG environment (usually called `rmg_env`). It is recommended to follow the [Developer installation by source using Anaconda](http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/index.html#for-developers-installation-by-source-using-anaconda-environment) instructions.
 - Install other requirements from the [requirements.txt](https://github.com/ReactionMechanismGenerator/ARC/blob/master/requirements.txt) file in ARC after activating the RMG environment: `pip install -r requirements.txt`
 
 #### 3. Generate RSA SSH keys
