@@ -37,3 +37,8 @@ In addition to the running instructions, advanced features worth looking at are 
 
 See [[Advanced features|Advanced-features]]
 
+## Report issues
+Found a bug? Have comments? Issues should be reported in this GitHub repo on the issues page.
+
+## Become a contributor
+Contributions are most welcome! Contributions are in the form of a Pull Request, generally following the [Contributor Guidelines of RMG](https://github.com/ReactionMechanismGenerator/RMG-Py/wiki/RMG-Contributor-Guidelines).
