@@ -31,4 +31,5 @@ The local Project folder contains the following directory tree:
     - _chem.inp: A Chemkin format NASA polynomial of the thermo data for the Species_
     - _`Species label` arkane output.py: The Arkane output file for the Species_
     - _species_dictionary.txt: The adjacency list for the Species_
+  - **TSs** (with a similar structure as described for Species above)
   - **Reactions** (soon to be implemented)
