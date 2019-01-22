@@ -18,6 +18,7 @@
 19. if mol/smiles/adjlist is give, determine multiplicity automatically; guess 1/2 for xyz
 20. Organize project name in yaml and running directory of input file conflict...
 21. An info file for each species with the process it went through (troubleshooting) and final software and levels and tweaks (shift?) used, as well as S2 and T1.
+22. Add `lot_settings` for specifying software for each level of theory
 
 ### Thermo
 1. Benchmark thermo
