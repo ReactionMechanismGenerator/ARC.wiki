@@ -1,11 +1,10 @@
 Each ARC Project has a library of its own. If ARC is run from the terminal with an input file (whether an input or a restart file) then the folder in which the input file is located becomes the Project's folder. If ARC is run from Jupyter Notebook, a folder with the Project's name is created under `ARC/Projects/`. A respective Project folder is also created on each of the servers ARC uses for a Project under `~/runs/ARC_Projects/`.
 
-After running a Project, the local Project folder will contain the following files:
-- **arc.log**: Details of the project execution procedure and troubleshootings
-- **<Project_name>.info**: A quick record of the levels of theory used for the project, the servers used and the Species / TSs / Reactions calculated with respective execution times, where <Project_name> is the actual Project name. Note that ARC periodically check the servers for terminated Jobs, hence execution time is only an estimate and isn't parsed from the Job's output file; also note that restarting ARC causes inaccuracies in the reported execution times, and the actual times might be significantly shorter.
-- **restart.yml**: A restart file for restarting the Project, constantly updates while ARC is running and the Project is in progress.
-
-The local Project folder contains the following directory tree:
+After running a Project, the local Project folder will contain the following directory tree:
+- _**arc.log**: Details of the project execution procedure and troubleshootings_
+- _**<Project_name>.info**: A quick record of the levels of theory used for the project, the servers used and the Species / TSs / Reactions calculated with respective execution times, where <Project_name> is the actual Project name. Note that ARC periodically check the servers for terminated Jobs, hence execution time is only an estimate and isn't parsed from the Job's output file; also note that restarting ARC causes inaccuracies in the reported execution times, and the actual times might be significantly shorter._
+- _**restart.yml**: A restart file for restarting the Project, constantly updates while ARC is running and the Project is in progress._
+- _Any additional backup files (i.e., `arc.old.log` and `restart.old.yml`), if relevant_
 - **calcs**:
   - **Species**
     - `Species label`
