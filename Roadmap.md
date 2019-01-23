@@ -9,7 +9,6 @@
 7. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
 10. Don't crush ARC if a species fails
 12. output citations of all relevant external code used per species/rxn
-13. YAML recipes for level of theories
 14. Another plotting form (3D xyz) instead of 3Dmol if it fails or for TSs
 15. Warn and troubleshoot if the output of a job hasn't advanced for an hour. But don't troubleshoot the same job again, since it might actually be very intensive.
 16. Save existing log file as old, start a new log file for each run
