@@ -28,6 +28,7 @@ After running a Project, the local Project folder will contain the following dir
       - _`Species label`.gjf: A dummy Gaussian input file with the Species' geometry for further geometry manipulations in GaussView_
       - _`Species label`.xyz: An [XYZ file](https://en.wikipedia.org/wiki/XYZ_file_format) with the Species' geometry for further geometry manipulations in other software such as [Avogadro](https://avogadro.cc/)_
     - _chem.inp: A Chemkin format NASA polynomial of the thermo data for the Species_
+    - _`Species label` arkane input.py: An Arkane species file to be used independently in further Arkane computations if desired (note that the YAML file generated will function the same, and is probably preferable since it has no absolute paths for QM output files)_
     - _`Species label` arkane output.py: The Arkane output file for the Species_
     - _species_dictionary.txt: The adjacency list for the Species_
   - **TSs** (with a similar structure as described for Species above)
