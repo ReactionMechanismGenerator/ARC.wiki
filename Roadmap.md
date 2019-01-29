@@ -14,6 +14,7 @@
 12. If a rotor scan is lower than x kJ/mol, treat it as a FreeRotor
 13. Determine which rotors break the TS and invalidate them
 14. Use a FreeRotor below a max peak threshold instead of a HinderedRotor
+15. TS: save a 3D fig for each guess method (and the best one), also visualization of the freq job - just the freq output
 
 ### Thermo
 1. Benchmark thermo
