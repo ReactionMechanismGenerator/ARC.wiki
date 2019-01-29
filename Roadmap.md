@@ -7,18 +7,12 @@
 6. enable users to use self-made Atom Energy corrections for Arkane
 8. freq scale factor by the user
 7. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
-10. Don't crush ARC if a species fails
-12. output citations of all relevant external code used per species/rxn
-14. Another plotting form (3D xyz) instead of 3Dmol if it fails or for TSs
-15. Warn and troubleshoot if the output of a job hasn't advanced for an hour. But don't troubleshoot the same job again, since it might actually be very intensive.
-16. Save existing log file as old, start a new log file for each run
-17. Don't overwrite the restart file, save it if it exists from previous runs
-18. Species.charge default value of 0
-19. if mol/smiles/adjlist is give, determine multiplicity automatically; guess 1/2 for xyz
-20. Organize project name in yaml and running directory of input file conflict...
-21. An info file for each species with the process it went through (troubleshooting) and final software and levels and tweaks (shift?) used, as well as S2 and T1.
-22. Add `lot_settings` for specifying software for each level of theory
-23. If a rotor scan is lower than x kJ/mol, treat it as a FreeRotor
+8. output citations of all relevant external code used per species/rxn
+9. Plot TS in ASE
+10. save S2 and T1 in final project info file.
+11. Add `lot_settings` for specifying software for each level of theory
+12. If a rotor scan is lower than x kJ/mol, treat it as a FreeRotor
+13. Determine which rotors break the TS and invalidate them
 
 ### Thermo
 1. Benchmark thermo
