@@ -7,15 +7,14 @@ Note: ARC was only tested on Linux machines ([Ubuntu 18.04.1 LTS](http://release
 - Add ARC to your local path in `.bashrc`: `export PYTHONPATH=$PYTHONPATH:~/Path/to/ARC/` (make sure to change `~/Path/to/ARC/` accordingly)
 
 #### 2. Install dependencies
-- Install the latest DEVELOPER version of RMG (which has Arkane) and activate the RMG environment (usually called `rmg_env`). It is recommended to follow the [Developer installation by source using Anaconda](http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/index.html#for-developers-installation-by-source-using-anaconda-environment) instructions.
+- Install the latest DEVELOPER version of RMG (which has Arkane) and activate the RMG environment (usually called `rmg_env`). It is recommended to follow RMG's [Developer installation by source using Anaconda](http://reactionmechanismgenerator.github.io/RMG-Py/users/rmg/installation/index.html#for-developers-installation-by-source-using-anaconda-environment) instructions.
 - Install other requirements from the [requirements.txt](https://github.com/ReactionMechanismGenerator/ARC/blob/master/requirements.txt) file in ARC after activating the RMG environment: `pip install -r requirements.txt`
 
 #### 3. Generate RSA SSH keys
 - Generate RSA SSH keys for your favorite server/s on which relevant ESS is installed. Instructions for generating RSA keys could be found [here](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2).
 
 #### 4. Define servers
-- Make sure that the server/s address/es and your username under `un` in the above `servers` dictionary are all updated.
-- Update all additional dictionaries in [ARC/arc/settings.py](https://github.com/ReactionMechanismGenerator/ARC/blob/master/arc/settings.py) (e.g., software_server, submit_command, delete_command...) if needed.
+- Make sure that the server/s address/es and your username under `un` in the `servers` dictionary in [ARC/arc/settings.py](https://github.com/ReactionMechanismGenerator/ARC/blob/master/arc/settings.py) are all updated.
 - Update the submit scripts in [ARC/arc/job/submit.py](https://github.com/ReactionMechanismGenerator/ARC/blob/master/arc/job/submit.py) according to your servers' definitions.
 - Copy the RSA SSH key path/s on your local machine to [ARC/arc/settings.py](https://github.com/ReactionMechanismGenerator/ARC/blob/master/arc/settings.py) in the `servers` dictionary under `keys`.
 
