@@ -13,6 +13,7 @@
 11. Add `lot_settings` for specifying software for each level of theory
 12. If a rotor scan is lower than x kJ/mol, treat it as a FreeRotor
 13. Determine which rotors break the TS and invalidate them
+14. Use a FreeRotor below a max peak threshold instead of a HinderedRotor
 
 ### Thermo
 1. Benchmark thermo
