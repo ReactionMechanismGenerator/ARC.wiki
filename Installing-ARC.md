@@ -17,7 +17,7 @@ Note: ARC was only tested on Linux machines ([Ubuntu 18.04.1 LTS](http://release
 - Make sure that the server/s address/es and your username under `un` in the above `servers` dictionary are all updated.
 - Update all additional dictionaries in [ARC/arc/settings.py](https://github.com/ReactionMechanismGenerator/ARC/blob/master/arc/settings.py) (e.g., software_server, submit_command, delete_command...) if needed.
 - Update the submit scripts in [ARC/arc/job/submit.py](https://github.com/ReactionMechanismGenerator/ARC/blob/master/arc/job/submit.py) according to your servers' definitions.
-- Copy the RSA SSH key path/s to [ARC/arc/settings.py](https://github.com/ReactionMechanismGenerator/ARC/blob/master/arc/settings.py) in the `servers` dictionary under `keys`.
+- Copy the RSA SSH key path/s on your local machine to [ARC/arc/settings.py](https://github.com/ReactionMechanismGenerator/ARC/blob/master/arc/settings.py) in the `servers` dictionary under `keys`.
 
 #### 5. Test
 - Run the [ARCDemo.ipynb](https://github.com/ReactionMechanismGenerator/ARC/blob/master/ipython/ARC%20Demo.ipynb) to test ARC. This demo also shows different methods to define species for thermoproperties calculations.
