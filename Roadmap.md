@@ -15,6 +15,7 @@
 13. Determine which rotors break the TS and invalidate them
 14. Use a FreeRotor below a max peak threshold instead of a HinderedRotor
 15. TS: save a 3D fig for each guess method (and the best one), also visualization of the freq job - just the freq output
+16. restart is buggy: why is it re-running rotors?
 
 ### Thermo
 1. Benchmark thermo
