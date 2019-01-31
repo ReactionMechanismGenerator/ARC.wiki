@@ -16,6 +16,12 @@
 14. Use a FreeRotor below a max peak threshold instead of a HinderedRotor
 15. TS: save a 3D fig for each guess method (and the best one), also visualization of the freq job - just the freq output
 16. restart is buggy: why is it re-running rotors?
+17. Plot TSs using ASE (https://wiki.fysik.dtu.dk/ase/ase/io/io.html#module-ase.io, geometry_generation_demonstration.ipynb in AutoTST)
+18. degeneracy factors review after Goldman's PR in Arkane
+19. How to troubleshoot wrong number of imaginary frequencies in a TS? Just try a different guess?
+20. Add ARC's approach for H Abstraction TS guesses
+21. We do need modelChemistry even for rates. Review this, maybe generate AEC if doesn't exist
+22. How to DETERMINE rotors for a TS w/o 2D geometry?
 
 ### Thermo
 1. Benchmark thermo
