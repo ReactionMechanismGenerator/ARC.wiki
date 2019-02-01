@@ -5,33 +5,33 @@
 4. **read Arkane YAML file**
 5. create RMG libraries at the end of the job
 6. enable users to use self-made Atom Energy corrections for Arkane
-8. freq scale factor by the user
-7. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
-8. output citations of all relevant external code used per species/rxn
-9. Plot TS in ASE
+7. freq scale factor by the user
+8. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
+9. output citations of all relevant external code used per species/rxn
 10. save S2 and T1 in final project info file.
 11. Add `lot_settings` for specifying software for each level of theory
-12. If a rotor scan is lower than x kJ/mol, treat it as a FreeRotor
-13. Determine which rotors break the TS and invalidate them
-14. Use a FreeRotor below a max peak threshold instead of a HinderedRotor
 15. TS: save a 3D fig for each guess method (and the best one), also visualization of the freq job - just the freq output
-16. restart is buggy: why is it re-running rotors?
-17. Plot TSs using ASE (https://wiki.fysik.dtu.dk/ase/ase/io/io.html#module-ase.io, geometry_generation_demonstration.ipynb in AutoTST)
+16. **restart is buggy: why is it re-running rotors?**
 18. degeneracy factors review after Goldman's PR in Arkane
 19. How to troubleshoot wrong number of imaginary frequencies in a TS? Just try a different guess?
 20. Add ARC's approach for H Abstraction TS guesses
 21. We do need modelChemistry even for rates. Review this, maybe generate AEC if doesn't exist
+
+### Rotors
+1. Implement [torsiondrive](https://github.com/lpwgroup/torsiondrive)
+12. If a rotor scan is lower than x kJ/mol, treat it as a FreeRotor. Use a FreeRotor below a max peak threshold instead of a HinderedRotor
+13. Determine which rotors break the TS and invalidate them
 22. How to DETERMINE rotors for a TS w/o 2D geometry?
 23. It's not a rotor if two of the pivots are `C#C`, e.g., in CC#C the CH3 group rotates, but the C-C doesn't
+4. TS's and rotor scans: when does a rotor invalidate a TS? Determine which rotors to scan in a TS. Mayme everything 1st degree in distance from an atom that has a large displacement for the imaginary freq shouldn't be a pivotal atom
 
 ### Thermo
-1. Benchmark thermo
+1. Benchmark thermo (first solve FreeRotor)
 
 ### Reactions
-1. Reactions, with provided TS xyz guess at first (inc. IRC)
+1. IRC
 2. GSM, FSM, SSM, AutoTST, QST2, kinbot, etc.
 3. Barrierless
-4. TS's and rotor scans: when does a rotor invalidate a TS? Determine which rotors to scan in a TS. Mayme everything 1st degree in distance from an atom that has a large displacement for the imaginary freq shouldn't be a pivotal atom
 5. QChem FSM: http://www.q-chem.com/qchem-website/manual/qchem43_manual/sect-approx_hess.html
 6. QChem IRC: http://www.q-chem.com/qchem-website/manual/qchem44_manual/sec-IRC.html
 8. Auto-generate all H-abs conformational guesses for a TS using brute force
