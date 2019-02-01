@@ -36,6 +36,7 @@
 7. Ability to input/process several xyz guesses for a TS
 8. Auto-generate all H-abs conformational guesses for a TS
 9. A TS should store its source for the xyz guess, eventually show which method succeeded per rxn
+10. NEB: https://www.scm.com/doc/Tutorials/ADF/Transition_State_with_ASE.html, https://wiki.fysik.dtu.dk/ase/ase/neb.html
 
 ### PDep
 1. Auto calc L-J coefficients using 1DMin
