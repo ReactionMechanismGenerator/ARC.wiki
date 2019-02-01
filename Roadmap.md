@@ -33,9 +33,8 @@
 4. TS's and rotor scans: when does a rotor invalidate a TS? Determine which rotors to scan in a TS. Mayme everything 1st degree in distance from an atom that has a large displacement for the imaginary freq shouldn't be a pivotal atom
 5. QChem FSM: http://www.q-chem.com/qchem-website/manual/qchem43_manual/sect-approx_hess.html
 6. QChem IRC: http://www.q-chem.com/qchem-website/manual/qchem44_manual/sec-IRC.html
-7. Ability to input/process several xyz guesses for a TS
-8. Auto-generate all H-abs conformational guesses for a TS
-9. A TS should store its source for the xyz guess, eventually show which method succeeded per rxn
+8. Auto-generate all H-abs conformational guesses for a TS using brute force
+9. Report method successes and failures for TSs
 10. NEB: https://www.scm.com/doc/Tutorials/ADF/Transition_State_with_ASE.html, https://wiki.fysik.dtu.dk/ase/ase/neb.html
 
 ### PDep
@@ -45,7 +44,7 @@
 1. MRCI (Automated Selection of Active Orbital Spaces: https://pubs.acs.org/doi/10.1021/acs.jctc.6b00156)
 2. check and report spin contamination (in molpro, this is in the output.log file(!) as "Spin contamination <S**2-Sz**2-Sz>     0.00000000")
 3. check and report T1 and leading C1 coefficient if MRCI is run
-4. Add NWChem, Orca, psi4
+4. Add NWChem, Orca, psi4, Torsion-drive
 5. For BAC, use NBO to determine most representative resonance structure
 6. Memory trsh in molpro is incorrect: need to add the request diff, not reset it to the requested value. Division by 2?
 
