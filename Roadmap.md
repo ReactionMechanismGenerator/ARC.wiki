@@ -22,6 +22,7 @@
 20. Add ARC's approach for H Abstraction TS guesses
 21. We do need modelChemistry even for rates. Review this, maybe generate AEC if doesn't exist
 22. How to DETERMINE rotors for a TS w/o 2D geometry?
+23. It's not a rotor if two of the pivots are `C#C`, e.g., in CC#C the CH3 group rotates, but the C-C doesn't
 
 ### Thermo
 1. Benchmark thermo
