@@ -2,7 +2,7 @@
 1. mongodb (https://github.com/PACChem/QTC/blob/master/qtc/dbtools.py)
 2. EStokTP
 3. isomorphism check for final conformer
-4. read Arkane YAML file
+**4. read Arkane YAML file**
 5. create RMG libraries at the end of the job
 6. enable users to use self-made Atom Energy corrections for Arkane
 8. freq scale factor by the user
