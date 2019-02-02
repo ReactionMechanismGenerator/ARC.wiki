@@ -14,7 +14,6 @@
 16. **restart is buggy: why is it re-running rotors?**
 18. degeneracy factors review after Goldman's PR in Arkane
 19. How to troubleshoot wrong number of imaginary frequencies in a TS? Just try a different guess?
-20. Add ARC's approach for H Abstraction TS guesses
 21. We do need modelChemistry even for rates. Review this, maybe generate AEC if doesn't exist
 
 ### Rotors
