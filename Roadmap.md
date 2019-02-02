@@ -35,7 +35,7 @@
 5. QChem FSM: http://www.q-chem.com/qchem-website/manual/qchem43_manual/sect-approx_hess.html
 6. QChem IRC: http://www.q-chem.com/qchem-website/manual/qchem44_manual/sec-IRC.html
 8. Auto-generate all H-abs conformational guesses for a TS using brute force
-9. Report method successes and failures for TSs
+9. Report method successes and failures for TSs. `Species.ts_report`
 10. NEB: https://www.scm.com/doc/Tutorials/ADF/Transition_State_with_ASE.html, https://wiki.fysik.dtu.dk/ase/ase/neb.html, https://wiki.fysik.dtu.dk/ase/tutorials/neb/idpp.html#idpp-tutorial
 
 ### PDep
