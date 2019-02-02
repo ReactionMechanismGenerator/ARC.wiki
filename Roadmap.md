@@ -17,7 +17,7 @@
 21. We do need modelChemistry even for rates. Review this, maybe generate AEC if doesn't exist
 
 ### Rotors
-1. Implement [torsiondrive](https://github.com/lpwgroup/torsiondrive)
+1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
 12. If a rotor scan is lower than x kJ/mol, treat it as a FreeRotor. Use a FreeRotor below a max peak threshold instead of a HinderedRotor
 22. How to DETERMINE rotors for a TS w/o 2D geometry?
 23. It's not a rotor if one of the pivots is a `C#C`, e.g., in CC#C the CH3 group rotates, but the C-C doesn't
