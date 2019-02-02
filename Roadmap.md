@@ -21,7 +21,7 @@
 12. If a rotor scan is lower than x kJ/mol, treat it as a FreeRotor. Use a FreeRotor below a max peak threshold instead of a HinderedRotor
 13. Determine which rotors break the TS and invalidate them
 22. How to DETERMINE rotors for a TS w/o 2D geometry?
-23. It's not a rotor if two of the pivots are `C#C`, e.g., in CC#C the CH3 group rotates, but the C-C doesn't
+23. It's not a rotor if one of the pivots is a `C#C`, e.g., in CC#C the CH3 group rotates, but the C-C doesn't
 4. TS's and rotor scans: when does a rotor invalidate a TS? Determine which rotors to scan in a TS. Mayme everything 1st degree in distance from an atom that has a large displacement for the imaginary freq shouldn't be a pivotal atom
 
 ### Thermo
