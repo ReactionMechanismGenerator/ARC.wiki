@@ -51,6 +51,6 @@
 1. **Run locally** (on a server)
 9. trsh rmg server
 10. job list (Colin)
-24. Solve Eqw status on server
+24. Solve Eqw status on server: `qmod -cj jobid` if `Eqw` is detected (first wait 30 sec)
 
 ### Add a functional iPy notebook test
