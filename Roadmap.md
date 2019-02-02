@@ -49,7 +49,7 @@
 7. Implement Mark Payne's suggestion of first running freq and reading the Hess before optimizing a TS in QChem
 
 ### Servers
-1. **Run locally** (on a server)
+1. **Run locally** (on a server), and remove `ssh` from `settings`
 9. trsh rmg server
 10. job list (Colin)
 24. Solve Eqw status on server: `qmod -cj jobid` if `Eqw` is detected (first wait 30 sec)
