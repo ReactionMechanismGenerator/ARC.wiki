@@ -46,6 +46,7 @@
 4. Add NWChem, Orca, psi4, Torsion-drive
 5. For BAC, use NBO to determine most representative resonance structure
 6. Memory trsh in molpro is incorrect: need to add the request diff, not reset it to the requested value. Division by 2?
+7. Implement Mark Payne's suggestion of first running freq and reading the Hess before optimizing a TS in QChem
 
 ### Servers
 1. **Run locally** (on a server)
