@@ -27,3 +27,4 @@ If this feature does not work for you as expected, you can simply by-pass it by 
 
 #### 6. Test
 - Run the [ARCDemo.ipynb](https://github.com/ReactionMechanismGenerator/ARC/blob/master/ipython/ARC%20Demo.ipynb) to test ARC. This demo also shows different methods to define species for thermoproperties calculations.
+- If you'd like, running continuous integration tests is done by typing `make test` in the ARC directory (after activating the environment)
