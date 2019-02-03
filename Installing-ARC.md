@@ -18,5 +18,12 @@ Note: ARC was only tested on Linux machines ([Ubuntu 18.04.1 LTS](http://release
 - Update the submit scripts in [ARC/arc/job/submit.py](https://github.com/ReactionMechanismGenerator/ARC/blob/master/arc/job/submit.py) according to your servers' definitions.
 - Copy the RSA SSH key path/s on your local machine to [ARC/arc/settings.py](https://github.com/ReactionMechanismGenerator/ARC/blob/master/arc/settings.py) in the `servers` dictionary under `keys`.
 
-#### 5. Test
+#### 5. Associating software with servers
+ARC has an automated radar feature that scans the servers it has access to, and discovers relevant ESS (electronic structure software) it is familiar with. In order for this feature to function, just make sure your `.bashrc` file on the server\s does not have an interactive shell check. If it does, disable it.
+
+You can check only the radar feature using the [ARC ESS diagnostics](https://github.com/ReactionMechanismGenerator/ARC/blob/master/ipython/ARC%20ESS%20diagnostics.ipynb) notebook.
+
+If this feature does not work for you as expected, you can simply by-pass it by providing ARC an [`ess_settings`](https://github.com/ReactionMechanismGenerator/ARC/wiki/Advanced-features#electronic-structure-software-settings) dictionary.
+
+#### 6. Test
 - Run the [ARCDemo.ipynb](https://github.com/ReactionMechanismGenerator/ARC/blob/master/ipython/ARC%20Demo.ipynb) to test ARC. This demo also shows different methods to define species for thermoproperties calculations.
