@@ -33,6 +33,8 @@ species:
 
 If you would like to run a composite method (e.g., CBS-QB3), pass the composite method name in the `composite_method` argument. Also consider changing the `freq_for_composite` accordingly in the `settings.py` file (currently this is not an ARC argument).
 
+Note that if you'd like to compute properties using different levels of theory, you should run separate ARC jobs, one (or more) per level.
+
 ## Defining species
 Species can be defined either using SMILES, adjLists or xyz coordinates. Alternatively, ARC can also process the structure information from an RMG Species object. See the `ARC Demo` notebook for examples including how to correctly pass an RMG Species object. Below are different examples for defining species in an input file:
 
