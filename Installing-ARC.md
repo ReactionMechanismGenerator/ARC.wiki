@@ -1,4 +1,4 @@
-Note: ARC was only tested on Linux machines ([Ubuntu 18.04.1 LTS](http://releases.ubuntu.com/18.04/)). It might work on Mac's, but we don't expect it to work on Windows due to its dependencies.
+Note: ARC was only tested on Linux machines ([Ubuntu 18.04.1 LTS](http://releases.ubuntu.com/18.04/)). It might work on Mac's, but we don't expect it to work on Windows.
 
 #### 1. Clone and setup path
 - Download and install the [Anaconda Python Platform](continuum.io/downloads) for Python 2.7 if you haven't already.
