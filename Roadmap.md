@@ -15,6 +15,7 @@
 18. degeneracy factors review after Goldman's PR in Arkane
 19. How to troubleshoot wrong number of imaginary frequencies in a TS? Just try a different guess?
 21. We do need modelChemistry even for rates. Review this, maybe generate AEC if doesn't exist
+22. Add an optional stability test to Gaussian jobs: http://gaussian.com/stable/
 
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
