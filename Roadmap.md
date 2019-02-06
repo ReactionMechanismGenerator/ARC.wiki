@@ -9,6 +9,7 @@
 8. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
 9. output citations of all relevant external code used per species/rxn
 10. save S2 and T1 in final project info file.
+11. If S2 is high, use rohf (but then don't use SCF=QC in Gaussian for troubleshooting, use `USE=L506` instead: http://gaussian.com/scf/)
 11. Add `lot_settings` for specifying software for each level of theory
 15. TS: save a 3D fig for each guess method (and the best one), also visualization of the freq job - just the freq output
 16. **restart is buggy: why is it re-running rotors?**
