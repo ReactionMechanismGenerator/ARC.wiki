@@ -18,6 +18,7 @@
 21. We do need modelChemistry even for rates. Review this, maybe generate AEC if doesn't exist
 22. Add an optional stability test to Gaussian jobs: http://gaussian.com/stable/
 23. Limit the number of timed a job type is spawned per species
+24. Get optical isomers and symmetry for TSs!
 
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
