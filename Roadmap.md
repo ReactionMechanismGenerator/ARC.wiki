@@ -19,6 +19,7 @@
 22. Add an optional stability test to Gaussian jobs: http://gaussian.com/stable/
 23. Limit the number of timed a job type is spawned per species
 24. Get optical isomers and symmetry for TSs!
+25. If a job took more than 5 days, increase the time request in the submit file and re-submit. Alternatively, give a larger time request depending on the molecule size.
 
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
