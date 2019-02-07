@@ -55,9 +55,10 @@
 
 ### Servers
 1. **Run locally** (on a server), and remove `ssh` from `settings`
-9. trsh rmg server
-10. job list (Colin)
-24. Solve Eqw status on server: `qmod -cj jobid` if `Eqw` is detected (first wait 30 sec)
+2. trsh rmg server
+3. job arrays (Colin\Brian)
+4. How to use Job Arrays: https://arc-ts.umich.edu/software/torque/job-arrays/
+5. Solve Eqw status on server: `qmod -cj jobid` if `Eqw` is detected (first wait 30 sec)
 
 ### Database
 1. Also store a set for fitting AEC and BEC
