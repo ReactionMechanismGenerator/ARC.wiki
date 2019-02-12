@@ -21,6 +21,7 @@
 25. If a job took more than 5 days, increase the time request in the submit file and re-submit. Alternatively, give a larger time request depending on the molecule size.
 26. Visualize the imaginary frequency of TSs
 27. If opt job required troubleshooting, apply the same for the fine opt
+28. Parse actual job times at the end of a run, output a time table for each Species/TS
 
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
