@@ -1,5 +1,5 @@
 ### General
-2. EStokTP
+1. EStokTP
 3. isomorphism check for final conformer
 4. **read Arkane YAML file**
 5. create RMG libraries at the end of the job
@@ -22,6 +22,7 @@
 26. Visualize the imaginary frequency of TSs
 27. If opt job required troubleshooting, apply the same for the fine opt
 28. Parse actual job times at the end of a run, output a time table for each Species/TS
+29. Relax TS troubleshooting, check if diameter is now larger
 
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
