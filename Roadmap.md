@@ -57,6 +57,7 @@
 5. For BAC, use NBO to determine most representative resonance structure
 6. Memory trsh in molpro is incorrect: need to add the request diff, not reset it to the requested value. Division by 2?
 7. Implement Mark Payne's suggestion of first running freq and reading the Hess before optimizing a TS in QChem
+8. Certain functionals in QChem don't have parallelization of Hessians, so freq jobs are slow. We might be able to speed it up using `IDERIV` set to ` (instead of 2)
 
 ### Servers
 1. **Run locally** (on a server), and remove `ssh` from `settings`
