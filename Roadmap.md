@@ -23,6 +23,7 @@
 27. If opt job required troubleshooting, apply the same for the fine opt
 28. Parse actual job times at the end of a run, output a time table for each Species/TS
 29. Relax TS troubleshooting, check if diameter is now larger
+30. If after 30 min no output file was generated on the server, resubmit job
 
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
