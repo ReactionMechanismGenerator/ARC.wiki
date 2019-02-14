@@ -5,7 +5,7 @@
 - [[Running ARC|Running ARC]]
 - [[Advanced features|Advanced features]]
 - [[File structure|File structure]]
-- [[API|API]]
+- [[API|ARC's API]]
 - [[Release notes|Release notes]]
 
 #### [[Roadmap|Roadmap]]
