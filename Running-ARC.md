@@ -27,9 +27,9 @@ then, simply typing `arc` in any folder with a valid input.yml file in it will e
 ARC automatically creates restart files in the same format as its input files. If ARC crashes, e.g. due to connectivity issues or shutting down your machine, simply typing `arcrestart` will cause ARC to restart. In restart mode, ARC is aware of all past submitted jobs and collects their output files or waits for them to terminate if they are still running.
 
 
-## Using Jupyter Notebook
+## Using API (or Jupyter Notebook)
 
-When run using a [Jupyter notebook](https://jupyter.org/), interactive 3D geometries are presented after final geometry optimizations (as opposed to running from the terminal). However, restarting ARC can currently only be done via a terminal (see above).
+When run using [[API|ARc's API]] or a [Jupyter notebook](https://jupyter.org/), interactive 3D geometries are presented after final geometry optimizations (as opposed to running from the terminal).
 
 To run, make sure to first activate the RMG environment with the additional dependencies (see [[Installation-instructions|Installing ARC]]).
 
