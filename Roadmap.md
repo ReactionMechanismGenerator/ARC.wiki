@@ -19,6 +19,7 @@
 18. Relax TS troubleshooting, check if diameter is now larger
 19. If after 30 min no output file was generated on the server, resubmit job
 20. Look at [MSTor](https://www.sciencedirect.com/science/article/pii/S0010465513001082?via%3Dihub) for conformer generation
+21. delete species_dictionary in Processor __init__, otherwise it appends and creates dups
 
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
