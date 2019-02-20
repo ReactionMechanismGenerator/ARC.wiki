@@ -33,3 +33,4 @@ If this feature does not work for you as expected, you can simply bypass it by p
 - `alias arc='source activate arc_env && python $arc_path/ARC.py input.yml'`
 - `alias arcrestart='source activate arc_env && python $arc_path/ARC.py restart.yml'`
 - `alias arcode='cd $arc_path'`
+- `alias arcj='cd $arc_path && source activate arc_env && jupyter notebook'`
