@@ -21,6 +21,7 @@
 20. Look at [MSTor](https://www.sciencedirect.com/science/article/pii/S0010465513001082?via%3Dihub) for conformer generation
 21. delete species_dictionary in Processor __init__, otherwise it appends and creates dups
 22. Arkane YAML: calculated freqs (not only projected), author, reviewer, Z-mat, rotors: pivots, scan, symmetry, fingerprints (molecular formula), aug-InChI. How to differentiate different conformers of a species?
+23. xyz to 2D using NBO/NRT main structure and make an RMG Species
 
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
