@@ -12,7 +12,7 @@
 11. We do need modelChemistry even for rates. Review this, maybe generate AEC if doesn't exist
 12. Add an optional stability test to Gaussian jobs: http://gaussian.com/stable/
 13. Limit the number of times a job type is spawned per species
-14. If a job took more than 5 days, increase the time request in the submit file and re-submit. Alternatively, give a larger time request depending on the molecule size.
+14. **Additional input argument: max job time**
 15. Visualize the imaginary frequency of TSs
 16. If opt job required troubleshooting, apply the same for the fine opt
 17. Parse actual job times at the end of a run, output a time table for each Species/TS
