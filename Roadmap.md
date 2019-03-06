@@ -12,7 +12,6 @@
 11. We do need modelChemistry even for rates. Review this, maybe generate AEC if doesn't exist
 12. Add an optional stability test to Gaussian jobs: http://gaussian.com/stable/
 13. Limit the number of times a job type is spawned per species
-14. **Additional input argument: max job time**
 15. Visualize the imaginary frequency of TSs
 16. If opt job required troubleshooting, apply the same for the fine opt
 17. Parse actual job times at the end of a run, output a time table for each Species/TS
@@ -22,7 +21,6 @@
 21. delete species_dictionary in Processor __init__, otherwise it appends and creates dups
 22. Arkane YAML: calculated freqs (not only projected), author, reviewer, Z-mat, rotors: pivots, scan, symmetry, fingerprints (molecular formula), aug-InChI. How to differentiate different conformers of a species?
 23. xyz to 2D using NBO/NRT main structure and make an RMG Species
-24. Organize submit scripts in ARC - automate it by knowing the server software and the ESS. Use [Mako](https://www.makotemplates.org/) for templates.
 
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
