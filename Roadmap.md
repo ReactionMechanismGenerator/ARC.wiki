@@ -42,6 +42,7 @@
 8. Auto-generate all H-abs conformational guesses for a TS using brute force
 9. Report method successes and failures for TSs. `Species.ts_report`
 10. NEB: https://www.scm.com/doc/Tutorials/ADF/Transition_State_with_ASE.html, https://wiki.fysik.dtu.dk/ase/ase/neb.html, https://wiki.fysik.dtu.dk/ase/tutorials/neb/idpp.html#idpp-tutorial
+11. TS: check normal displacement modes
 
 ### PDep
 1. Auto calc L-J coefficients using 1DMin
