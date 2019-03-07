@@ -34,15 +34,17 @@
 1. Benchmark thermo (first solve FreeRotor)
 
 ### Reactions
-1. IRC
-2. GSM, FSM, SSM, AutoTST, QST2, kinbot, etc.
-3. Barrierless
+1. Add dummy RMG families in ARC with templates only
+2. Reaction atom mapping: 2D (Matt) and 3D (Duminda)
+3. Implement QST2 in G, DEGSM, NEB, KinBot
+4. Barrierless
 5. QChem FSM: http://www.q-chem.com/qchem-website/manual/qchem43_manual/sect-approx_hess.html
 6. QChem IRC: http://www.q-chem.com/qchem-website/manual/qchem44_manual/sec-IRC.html
-8. Auto-generate all H-abs conformational guesses for a TS using brute force
-9. Report method successes and failures for TSs. `Species.ts_report`
-10. NEB: https://www.scm.com/doc/Tutorials/ADF/Transition_State_with_ASE.html, https://wiki.fysik.dtu.dk/ase/ase/neb.html, https://wiki.fysik.dtu.dk/ase/tutorials/neb/idpp.html#idpp-tutorial
-11. TS: check normal displacement modes
+7. Auto-generate all H-abs conformational guesses for a TS using brute force
+8. NEB: https://www.scm.com/doc/Tutorials/ADF/Transition_State_with_ASE.html, https://wiki.fysik.dtu.dk/ase/ase/neb.html, https://wiki.fysik.dtu.dk/ase/tutorials/neb/idpp.html#idpp-tutorial
+9. TS: check normal displacement modes (code by Colin)
+10. IRC check
+11. Clone and compile GSM automatically in ARC on selected server.
 
 ### PDep
 1. Auto calc L-J coefficients using 1DMin
