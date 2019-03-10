@@ -26,10 +26,9 @@
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
 2. How to DETERMINE rotors for a TS w/o 2D geometry?
-3. It's not a rotor if one of the pivots is a `C#C`, e.g., in CC#C the CH3 group rotates, but the C-C doesn't
+3. It's not a rotor if one of the pivots is a `C#C`, e.g., in CC#C the CH3 group rotates, but the C-C doesn't. E.g., as in cyanoisopropane `N#CC(C)(C)`
 4. TS's and rotor scans: when does a rotor invalidate a TS? Determine which rotors to scan in a TS. Maybe everything 1st degree in distance from an atom that has a large displacement for the imaginary freq shouldn't be a pivotal atom. Determine which rotors break the TS and invalidate them.
 5. Even if a rotor is invalidated, still change the dihedral if the initial conformer isn't the minimum.
-6. Scan with `F` if needed (MAtt Slack, Duminda). What's the effect on thermo?
 
 ### Thermo
 1. Benchmark thermo (first solve FreeRotor)
