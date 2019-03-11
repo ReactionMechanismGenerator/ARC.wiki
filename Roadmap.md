@@ -29,6 +29,7 @@
 3. It's not a rotor if one of the pivots is a `C#C`, e.g., in CC#C the CH3 group rotates, but the C-C doesn't. E.g., as in cyanoisopropane `N#CC(C)(C)`
 4. TS's and rotor scans: when does a rotor invalidate a TS? Determine which rotors to scan in a TS. Maybe everything 1st degree in distance from an atom that has a large displacement for the imaginary freq shouldn't be a pivotal atom. Determine which rotors break the TS and invalidate them.
 5. Even if a rotor is invalidated, still change the dihedral if the initial conformer isn't the minimum.
+6. Visualize 2-D rotors: https://www.oreilly.com/library/view/python-data-science/9781491912126/ch04.html (Figure 4-34. Labeled contours on top of an image)
 
 ### Thermo
 1. Benchmark thermo (first solve FreeRotor)
