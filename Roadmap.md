@@ -22,6 +22,8 @@
 22. Arkane YAML: calculated freqs (not only projected), author, reviewer, Z-mat, rotors: pivots, scan, symmetry, fingerprints (molecular formula), aug-InChI. How to differentiate different conformers of a species?
 23. xyz to 2D using NBO/NRT main structure and make an RMG Species
 24. Use [Read The Docs](https://readthedocs.org/) for documentation
+25. Save just the adjlists of conformers.
+26. Add an ability to run conformer search on a server
 
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
