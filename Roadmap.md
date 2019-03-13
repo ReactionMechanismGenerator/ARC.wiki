@@ -76,6 +76,7 @@
 4. GDB: http://gdb.unibe.ch/downloads/, https://datarepository.wolframcloud.com/resources/GDB9-Database
 5. BigQuery, https://en.wikipedia.org/wiki/BigQuery
 6. pandas can be used for JSON and SQL: https://pandas.pydata.org/pandas-docs/stable/user_guide/io.html
+7. HDF5, https://www.hdfgroup.org/solutions/hdf5
 
 ### Nice-to-have
 1. 
