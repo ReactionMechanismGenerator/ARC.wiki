@@ -48,6 +48,7 @@
 9. TS: check normal displacement modes (code by Colin)
 10. IRC check
 11. Clone and compile GSM automatically in ARC on selected server.
+12. If a species rotor scan finds a better conformer, make new TS guesses from it (keep old ones for comparison)
 
 ### PDep
 1. Auto calc L-J coefficients using 1DMin
