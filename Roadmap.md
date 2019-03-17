@@ -21,6 +21,9 @@
 24. Use [Read The Docs](https://readthedocs.org/) for documentation
 26. Add an ability to run conformer search on a server
 
+### RMG integration
+1. important species: SA, core from GAV, SA rxns, on PES of SA P-dep rxns, in collison-violators rxns
+
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
 2. How to DETERMINE rotors for a TS w/o 2D geometry?
