@@ -1,6 +1,5 @@
 ### General
 1. EStokTP
-2. isomorphism check for final conformer
 3. enable users to use self-made Atom Energy corrections for Arkane
 4. freq scale factor by the user
 5. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
