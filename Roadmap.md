@@ -8,12 +8,10 @@
 8. If S2 is high, use rohf (but then don't use SCF=QC in Gaussian for troubleshooting, use `USE=L506` instead: http://gaussian.com/scf/)
 9. Add `lot_settings` for specifying software for each level of theory
 10. How to troubleshoot wrong number of imaginary frequencies in a TS? Just try a different guess?
-11. We do need modelChemistry even for rates. Review this, maybe generate AEC if doesn't exist
 12. Add an optional stability test to Gaussian jobs: http://gaussian.com/stable/
 13. Limit the number of times a job type is spawned per species
 15. Visualize the imaginary frequency of TSs
-16. If opt job required troubleshooting, apply the same for the fine opt
-17. Parse actual job times at the end of a run, output a time table for each Species/TS
+16. If an opt job required troubleshooting, apply the same trsh for the fine opt
 18. Relax TS troubleshooting, check if diameter is now larger
 19. If after 30 min no output file was generated on the server, resubmit job
 20. Look at [MSTor](https://www.sciencedirect.com/science/article/pii/S0010465513001082?via%3Dihub) for conformer generation
@@ -21,7 +19,6 @@
 22. Arkane YAML: calculated freqs (not only projected), author, reviewer, Z-mat, rotors: pivots, scan, symmetry, fingerprints (molecular formula), aug-InChI. How to differentiate different conformers of a species?
 23. xyz to 2D using NBO/NRT main structure and make an RMG Species
 24. Use [Read The Docs](https://readthedocs.org/) for documentation
-25. Save just the adjlists of conformers.
 26. Add an ability to run conformer search on a server
 
 ### Rotors
@@ -30,10 +27,10 @@
 3. It's not a rotor if one of the pivots is a `C#C`, e.g., in CC#C the CH3 group rotates, but the C-C doesn't. E.g., as in cyanoisopropane `N#CC(C)(C)`
 4. TS's and rotor scans: when does a rotor invalidate a TS? Determine which rotors to scan in a TS. Maybe everything 1st degree in distance from an atom that has a large displacement for the imaginary freq shouldn't be a pivotal atom. Determine which rotors break the TS and invalidate them.
 5. Even if a rotor is invalidated, still change the dihedral if the initial conformer isn't the minimum.
-6. Visualize 2-D rotors: https://www.oreilly.com/library/view/python-data-science/9781491912126/ch04.html (Figure 4-34. Labeled contours on top of an image)
+6. Visualize 2-D rotors: https://www.oreilly.com/library/view/python-data-science/9781491912126/ch04.html (Figure 4-34. Labled contours on top of an image)
 
 ### Thermo
-1. Benchmark thermo (first solve FreeRotor)
+1. 
 
 ### Reactions
 1. Add dummy RMG families in ARC with templates only
