@@ -24,6 +24,7 @@
 ### RMG integration
 1. important species: SA, core from GAV, SA rxns, on PES of SA P-dep rxns, in collison-violators rxns
 2. Heuristics for determining levels of theory per size and chemistry
+3. Check species are not in other RMG libraries first?
 
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
