@@ -1,5 +1,4 @@
 ### General
-1. EStokTP
 3. enable users to use self-made Atom Energy corrections for Arkane
 4. freq scale factor by the user
 5. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
@@ -70,6 +69,7 @@
 3. job arrays (Colin\Brian)
 4. How to use Job Arrays: https://arc-ts.umich.edu/software/torque/job-arrays/
 5. Solve Eqw status on server: `qmod -cj jobid` if `Eqw` is detected (first wait 30 sec)
+6. Make servers in the ess dictionary a list, so if one runs out of disk space and changing the node does not help, change server if it has the same ESS
 
 ### Database
 1. Also store a set for fitting AEC and BEC
