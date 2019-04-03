@@ -33,8 +33,9 @@
 5. Even if a rotor is invalidated, still change the dihedral if the initial conformer isn't the minimum.
 6. Visualize 2-D rotors: https://www.oreilly.com/library/view/python-data-science/9781491912126/ch04.html (Figure 4-34. Labled contours on top of an image)
 
-### Thermo
-1. 
+### Tests
+1. Processor
+2. input and submit files
 
 ### Reactions
 1. Add dummy RMG families in ARC with templates only
