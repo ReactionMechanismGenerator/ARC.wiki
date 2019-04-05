@@ -1,5 +1,5 @@
 ### General
-3. enable users to use self-made Atom Energy corrections for Arkane
+1. enable users to use self-made Atom Energy corrections for Arkane
 4. freq scale factor by the user
 5. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
 6. output citations of all relevant external code used per species/rxn
@@ -82,6 +82,6 @@
 7. HDF5, https://www.hdfgroup.org/solutions/hdf5
 
 ### Nice-to-have
-1. 
+1. Output a reaction pathway (E0's) from Arkane
 
 ### Add a functional iPy notebook test
