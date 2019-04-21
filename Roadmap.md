@@ -1,6 +1,6 @@
 ### General
 1. enable users to use self-made Atom Energy corrections for Arkane
-4. freq scale factor by the user
+4. freq scale factor by the user & Duminda's script
 5. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
 6. output citations of all relevant external code used per species/rxn
 7. save S2 and T1 in final project info file.
