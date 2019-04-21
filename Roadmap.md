@@ -3,27 +3,25 @@
 4. freq scale factor by the user & Duminda's script
 5. Auto AEC & BAC (calc an entire experimental database on a certain level, then fit AEC and BAC)
 6. output citations of all relevant external code used per species/rxn
-7. save S2 and T1 in final project info file.
+7. save S2 and T1 in the final project info file.
 8. If S2 is high, use rohf (but then don't use SCF=QC in Gaussian for troubleshooting, use `USE=L506` instead: http://gaussian.com/scf/)
-9. Add `lot_settings` for specifying software for each level of theory
-10. How to troubleshoot wrong number of imaginary frequencies in a TS? Just try a different guess?
+10. How to troubleshoot a wrong number of imaginary frequencies in a TS? Just try a different guess?
 12. Add an optional stability test to Gaussian jobs: http://gaussian.com/stable/
 13. Limit the number of times a job type is spawned per species
 15. Visualize the imaginary frequency of TSs
 16. If an opt job required troubleshooting, apply the same trsh for the fine opt
 18. Relax TS troubleshooting, check if diameter is now larger
 19. If after 30 min no output file was generated on the server, resubmit job
-20. Look at [MSTor](https://www.sciencedirect.com/science/article/pii/S0010465513001082?via%3Dihub) for conformer generation
-21. delete species_dictionary in Processor __init__, otherwise it appends and creates dups
+20. Look at [MSTor](https://www.sciencedirect.com/science/article/pii/S0010465513001082?via%3Dihub) for conformer generation; Also try Pfizer's approach
+21. delete species_dictionary in Processor __init__, otherwise, it appends and creates dups
 22. Arkane YAML: calculated freqs (not only projected), author, reviewer, Z-mat, rotors: pivots, scan, symmetry, fingerprints (molecular formula), aug-InChI. How to differentiate different conformers of a species?
 23. xyz to 2D using NBO/NRT main structure and make an RMG Species
 24. Use [Read The Docs](https://readthedocs.org/) for documentation
-26. Add an ability to run conformer search on a server
+26. Add an ability to run conformer search on a server even if ARC is run locally
 
 ### RMG integration
 1. important species: SA, core from GAV, SA rxns, on PES of SA P-dep rxns, in collison-violators rxns
 2. Heuristics for determining levels of theory per size and chemistry
-3. Check species are not in other RMG libraries first?
 
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
@@ -73,7 +71,7 @@
 6. Make servers in the ess dictionary a list, so if one runs out of disk space and changing the node does not help, change server if it has the same ESS
 
 ### Database
-1. Also store a set for fitting AEC and BEC
+1. Also, store a set for fitting AEC and BEC
 2. mongodb (https://github.com/PACChem/QTC/blob/master/qtc/dbtools.py)
 3. see https://pubs.acs.org/doi/abs/10.1021/acs.jpca.5b05448, https://pubs.acs.org/doi/abs/10.1021/jp511403a
 4. GDB: http://gdb.unibe.ch/downloads/, https://datarepository.wolframcloud.com/resources/GDB9-Database
