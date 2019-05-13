@@ -12,12 +12,16 @@
 16. If an opt job required troubleshooting, apply the same trsh for the fine opt
 18. Relax TS troubleshooting, check if diameter is now larger
 19. If after 30 min no output file was generated on the server, resubmit job
-20. Look at [MSTor](https://www.sciencedirect.com/science/article/pii/S0010465513001082?via%3Dihub) for conformer generation; Also try Pfizer's approach
 21. delete species_dictionary in Processor __init__, otherwise, it appends and creates dups
 22. Arkane YAML: calculated freqs (not only projected), author, reviewer, Z-mat, rotors: pivots, scan, symmetry, fingerprints (molecular formula), aug-InChI. How to differentiate different conformers of a species?
 23. xyz to 2D using NBO/NRT main structure and make an RMG Species
 24. Use [Read The Docs](https://readthedocs.org/) for documentation
 26. Add an ability to run conformer search on a server even if ARC is run locally
+
+### Conformers
+1. Look at [MSTor](https://www.sciencedirect.com/science/article/pii/S0010465513001082?via%3Dihub)
+2. Cluster conformers and optimize all
+3. Use [OMEGA](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2859685/)
 
 ### RMG integration
 1. important species: SA, core from GAV, SA rxns, on PES of SA P-dep rxns, in collison-violators rxns
