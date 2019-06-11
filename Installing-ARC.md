@@ -1,7 +1,7 @@
 Note: ARC was only tested Linux ([Ubuntu 18.04.1 LTS](http://releases.ubuntu.com/18.04/)) and Mac machines. We don't expect it to work on Windows.
 
 #### 1. Clone and setup path
-- Download and install the [Anaconda Python Platform](continuum.io/downloads) for Python 2.7 if you haven't already.
+- Download and install the [Anaconda Python Platform](https://www.anaconda.com/distribution/) for Python 2.7 if you haven't already.
 - Get `git` if you don't have it already by typing `sudo apt-get install git` in a terminal.
 - Clone this repository to your local machine by typing the following command in the desired folder: `git clone https://github.com/ReactionMechanismGenerator/ARC.git`
 - Add ARC to your local path in `.bashrc`: `export PYTHONPATH=$PYTHONPATH:~/Path/to/ARC/` (make sure to change `~/Path/to/ARC/` accordingly)
