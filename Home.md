@@ -21,3 +21,4 @@ The purpose of this wiki is to provide information relevant for developers not f
 ## Developer Guides
 - [[ARC's Roadmap|Roadmap]]: Describe features we'd like to implement in ARC.
 - [[ARC Contributor Guidelines|ARC-Contributor-Guidelines]]: Process for contributing to ARC.
+- [[Making a new release|New-Release]]: Process for making a new ARC release.
