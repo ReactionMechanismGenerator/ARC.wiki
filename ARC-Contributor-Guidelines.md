@@ -46,7 +46,16 @@ Aside from the mandatory requirements, there are a number of other guidelines to
 - Make changes to ARC's documentation, as needed.
 
 ### Commits style:
-Commits that change either the documentation or tests should not involve other code changes and should start with the ``Docs: `` or ``Tests: `` keywords, respectively. Commits that fix bugs should start with the ``BugFix: `` keyword, and should not involve additional code changes such as new features. For all the above cases, a clear and concise commit title should follow, along with a detailed commit description.
+Use clear and concise commit title should follow, along with a detailed commit description.
+
+Certain commits should start with a special keyword:
+- ``Docs: `` for commits that modify the documentation
+- ``Tests: `` for commits that add/modify tests
+- ``Minor: `` for minor changes
+- ``BugFix: `` for bug fixes
+
+The commit message should follow the keyword.
+Such commits should only contain the relevant content and not additional code changes.
 
 ### Reviewing a pull request:
 - New contributors are encouraged to review pull requests to gain experience. Depending on the complexity of the changes, a second review by a more experienced contributor might be necessary.
