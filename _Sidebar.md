@@ -1,5 +1,7 @@
 #### [[Home|Home]]
 
-#### [[Contributor Guidelines|ARC-Contributor-Guidelines]]
+### Guidelines
+- [[Contributor Guidelines|ARC-Contributor-Guidelines]]
+- [[Making a new release|New-Release]]
 
 #### [[Roadmap|Roadmap]]
