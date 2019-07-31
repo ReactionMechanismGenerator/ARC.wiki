@@ -57,6 +57,9 @@ Certain commits should start with a special keyword:
 The commit message should follow the keyword.
 Such commits should only contain the relevant content and not additional code changes.
 
+### Docstring:
+We try to adhere to the [[Google Style Python Docstrings|https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html]] to facilitate autodoc for the API.
+
 ### Reviewing a pull request:
 - New contributors are encouraged to review pull requests to gain experience. Depending on the complexity of the changes, a second review by a more experienced contributor might be necessary.
 - At least one other contributor must review and approve the pull request. If there are multiple authors, the pull request should be reviewed by a non-author, if possible.
