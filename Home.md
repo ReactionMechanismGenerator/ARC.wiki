@@ -14,7 +14,7 @@ and reactions.
 
 The purpose of this wiki is to provide information relevant for developers not found in the documentation. For other information, please see the links below:
  
-- Read the [Documentation]()
+- Read the [Documentation](https://reactionmechanismgenerator.github.io/ARC/index.html)
 - View the latest source code: [Github Source Code](https://github.com/ReactionMechanismGenerator/ARC)
 - Post issues and bugs on the [Github Issues Page](http://www.github.com/ReactionMechanismGenerator/RMG-Py/issues)
 
