@@ -1,24 +1,20 @@
 ### General
 1. output citations of all relevant external code used per species/rxn
-2. When terminating, report for each species which job out of the requested ones in job_types failed, or if everything passed, and whether thermo was calculated.
+2. When terminating, report for each species which job out of the requested ones in job_types failed, or if everything passed, and whether thermo was calculated. Make sucsess/failed species message tailored to job_types.
 7. save S2 and T1 in the final project info file.
 8. If S2 is high, use rohf (but then don't use SCF=QC in Gaussian for troubleshooting, use `USE=L506` instead: http://gaussian.com/scf/)
 10. How to troubleshoot a wrong number of imaginary frequencies in a TS? Just try a different guess?
 12. Add an optional stability test to Gaussian jobs: http://gaussian.com/stable/
 13. Limit the number of times a job type is spawned per species
 15. Visualize the imaginary frequency of TSs
-16. If an opt job required troubleshooting, apply the same trsh for the fine opt
+16. If an opt job required troubleshooting, apply the same trsh for the fine opt as well
 18. Relax TS troubleshooting, check if diameter is now larger
-21. delete species_dictionary in Processor __init__, otherwise, it appends and creates dups
-22. Arkane YAML: calculated freqs (not only projected), author, reviewer, Z-mat, rotors: pivots, scan, symmetry, fingerprints (molecular formula), aug-InChI. How to differentiate different conformers of a species?
-24. Use [Read The Docs](https://readthedocs.org/) for documentation
 26. Find the lowest barrier of a molecule (helpful for judging stability and most likely degradation pathway). See Maeda's work (Adeel's mentor, Japan) GRRM
 27. Organize scheduler and job into smaller functions with tests.
 
-
-### Conformers
-1. Look at [MSTor](https://www.sciencedirect.com/science/article/pii/S0010465513001082?via%3Dihub)
-3. Use [OMEGA](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2859685/)
+### Documentation
+1. Add standalone tools
+2. Add ARC's logic with a workflow image of calculation order
 
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
@@ -30,9 +26,10 @@
 ### Tests
 1. Processor
 2. input and submit files
+3. Functional server tests
 
 ### Reactions
-1. Add dummy RMG families in ARC with templates only
+1. Add dummy RMG families in ARC with templates only (for atom mapping)
 2. Reaction atom mapping: 2D (Matt) and 3D (Duminda)
 3. Implement QST2 in G, DEGSM, NEB, KinBot
 4. Barrierless CVTST
@@ -69,5 +66,3 @@
 
 ### Nice-to-have
 1. Output a reaction pathway (E0's) from Arkane
-
-### Add a functional iPy notebook test
