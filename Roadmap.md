@@ -67,3 +67,4 @@
 
 ### Nice-to-have
 1. Output a reaction pathway (E0's) from Arkane
+2. Software Management Plan (https://github.com/softwaresaved/software-management-plans)
