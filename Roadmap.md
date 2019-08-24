@@ -11,6 +11,9 @@
 18. Relax TS troubleshooting, check if diameter is now larger
 26. Find the lowest barrier of a molecule (helpful for judging stability and most likely degradation pathway). See Maeda's work (Adeel's mentor, Japan) GRRM
 27. Organize scheduler and job into smaller functions with tests.
+28. Make a separate troubleshooting module, relocate to job
+29. Transform the xyz attributes to array form
+30. A species should have a .rmg_mol attribute which is a list with b_mol, s_mol, and mol_list, and a .rd_mol
 
 ### Documentation
 1. Add standalone tools
