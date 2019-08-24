@@ -12,7 +12,7 @@
 26. Find the lowest barrier of a molecule (helpful for judging stability and most likely degradation pathway). See Maeda's work (Adeel's mentor, Japan) GRRM
 27. Organize scheduler and job into smaller functions with tests.
 28. Make a separate troubleshooting module, relocate to job
-29. Transform the xyz attributes to array form
+29. Transform the xyz attributes to an array form, also consider isotopes
 30. A species should have a .rmg_mol attribute which is a list with b_mol, s_mol, and mol_list, and a .rd_mol
 
 ### Documentation
