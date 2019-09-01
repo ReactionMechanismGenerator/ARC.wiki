@@ -14,6 +14,7 @@
 28. Make a separate troubleshooting module, relocate to job
 29. Transform the xyz attributes to an array form, also consider isotopes
 30. A species should have a .rmg_mol attribute which is a list with b_mol, s_mol, and mol_list, and a .rd_mol
+31. Implement an algorithm that uses the information of unsuccessful conformers (when a rotor scan finds a lower conformer) and comes up with guesses of what the global minimum could be
 
 ### Documentation
 1. Add standalone tools
@@ -22,6 +23,7 @@
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
 2. How to DETERMINE rotors for a TS w/o 2D geometry?
+3. Implement 2D rotors using Q2DTor
 4. TS's and rotor scans: when does a rotor invalidate a TS? Determine which rotors to scan in a TS. Maybe everything 1st degree in distance from an atom that has a large displacement for the imaginary freq shouldn't be a pivotal atom. Determine which rotors break the TS and invalidate them.
 5. Even if a rotor is invalidated, still change the dihedral if the initial conformer isn't the minimum.
 6. Visualize 2-D rotors: https://www.oreilly.com/library/view/python-data-science/9781491912126/ch04.html (Figure 4-34. Label contours on top of an image)
