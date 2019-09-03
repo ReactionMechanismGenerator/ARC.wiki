@@ -1,7 +1,6 @@
 ### General
 1. output citations of all relevant external code used per species/rxn
-2. When terminating, report for each species which job out of the requested ones in job_types failed, or if everything passed, and whether thermo was calculated. Make sucsess/failed species message tailored to job_types.
-7. save S2 and T1 in the final project info file.
+2. save S2 and T1 in the final project info file.
 8. If S2 is high, use rohf (but then don't use SCF=QC in Gaussian for troubleshooting, use `USE=L506` instead: http://gaussian.com/scf/)
 10. How to troubleshoot a wrong number of imaginary frequencies in a TS? Just try a different guess?
 12. Add an optional stability test to Gaussian jobs: http://gaussian.com/stable/
@@ -10,8 +9,8 @@
 16. If an opt job required troubleshooting, apply the same trsh for the fine opt as well
 18. Relax TS troubleshooting, check if diameter is now larger
 26. Find the lowest barrier of a molecule (helpful for judging stability and most likely degradation pathway). See Maeda's work (Adeel's mentor, Japan) GRRM
-27. Organize scheduler and job into smaller functions with tests.
-28. Make a separate troubleshooting module, relocate to job
+27. Organize scheduler and Job into smaller functions with tests.
+28. Make a separate troubleshooting module, relocate to Job
 29. Transform the xyz attributes to an array form, also consider isotopes
 30. A species should have a .rmg_mol attribute which is a list with b_mol, s_mol, and mol_list, and a .rd_mol
 31. Implement an algorithm that uses the information of unsuccessful conformers (when a rotor scan finds a lower conformer) and comes up with guesses of what the global minimum could be
@@ -23,7 +22,7 @@
 ### Rotors
 1. Implement torsiondrive: https://github.com/lpwgroup/torsiondrive, https://pypi.org/project/torsiondrive/
 2. How to DETERMINE rotors for a TS w/o 2D geometry?
-3. Implement 2D rotors using Q2DTor
+3. Implement (execute) 2D rotors using Q2DTor
 4. TS's and rotor scans: when does a rotor invalidate a TS? Determine which rotors to scan in a TS. Maybe everything 1st degree in distance from an atom that has a large displacement for the imaginary freq shouldn't be a pivotal atom. Determine which rotors break the TS and invalidate them.
 5. Even if a rotor is invalidated, still change the dihedral if the initial conformer isn't the minimum.
 6. Visualize 2-D rotors: https://www.oreilly.com/library/view/python-data-science/9781491912126/ch04.html (Figure 4-34. Label contours on top of an image)
