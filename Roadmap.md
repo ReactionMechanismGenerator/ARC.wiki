@@ -47,6 +47,7 @@
 11. Clone and compile GSM automatically in ARC on selected server.
 12. If a species rotor scan finds a better conformer, make new TS guesses from it (keep old ones for comparison)
 13. Preserve non-reacting sites' chirality in a reaction (this might mean creating a duplicate species, since it could also be the product in a different reaction with different chirality). Important for double-ended TS guess methods. See for example: `CNC1C2CCN(C1C)CC2 + HO2` <=> `CNC1C2CCN([C]1C)CC2 + H2O2`
+14. Add VTST, see e.g., http://akrmys.com/gpop/refmVtst.html
 
 ### ESS
 1. MRCI (Automated Selection of Active Orbital Spaces: https://pubs.acs.org/doi/10.1021/acs.jctc.6b00156)
