@@ -27,7 +27,8 @@
 5. Even if a rotor is invalidated, still change the dihedral if the initial conformer isn't the minimum.
 6. Visualize 2-D rotors: https://www.oreilly.com/library/view/python-data-science/9781491912126/ch04.html (Figure 4-34. Label contours on top of an image)
 7. Wait for all rotor scan jobs to terminate before troubleshooting rotors, so if two rotor scans find a lower conformer, the one which is lowest will be tried first (and all info will be saved for the global minimum algorithm)
-8. rotors in Orca: https://www.youtube.com/watch?v=EKJRaC240vg
+8. Rotors in Orca: https://www.youtube.com/watch?v=EKJRaC240vg
+9. Plotting 2D rotors should look like this: https://link.springer.com/article/10.1007/s00894-017-3508-4
 
 ### Tests
 1. Processor
