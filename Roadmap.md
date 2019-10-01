@@ -51,6 +51,9 @@
 13. Preserve non-reacting sites' chirality in a reaction (this might mean creating a duplicate species, since it could also be the product in a different reaction with different chirality). Important for double-ended TS guess methods. See for example: `CNC1C2CCN(C1C)CC2 + HO2` <=> `CNC1C2CCN([C]1C)CC2 + H2O2`
 14. Add VTST, see e.g., http://akrmys.com/gpop/refmVtst.html
 15. Use the official version of AutoTST (some tests will fail)
+16. NEB GPR: https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.156001
+17. pyGSM: https://github.com/ZimmermanGroup/molecularGSM/wiki
+18. ASE autoNEB: https://wiki.fysik.dtu.dk/ase/dev/_modules/ase/autoneb.html
 
 ### ESS
 1. MRCI (Automated Selection of Active Orbital Spaces: https://pubs.acs.org/doi/10.1021/acs.jctc.6b00156)
