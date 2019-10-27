@@ -54,6 +54,7 @@
 16. NEB GPR: https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.156001
 17. pyGSM: https://github.com/ZimmermanGroup/molecularGSM/wiki
 18. ASE autoNEB: https://wiki.fysik.dtu.dk/ase/dev/_modules/ase/autoneb.html
+19. NEBTERPOLATION using MD to find TSs: https://pubs.acs.org/doi/full/10.1021/acs.jctc.5b00830?src=recsys
 
 ### ESS
 1. MRCI (Automated Selection of Active Orbital Spaces: https://pubs.acs.org/doi/10.1021/acs.jctc.6b00156)
