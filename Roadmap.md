@@ -81,3 +81,5 @@
 ### Nice-to-have
 1. Output a reaction pathway (E0's) from Arkane
 2. Software Management Plan (https://github.com/softwaresaved/software-management-plans)
+3. NetworkX: https://networkx.github.io/
+4. pygal: http://www.pygal.org/en/stable/
