@@ -17,7 +17,21 @@ Step | Task | Person Responsible
 6 | Confirm that all checks pass and approve request | Reviewer
 7 | Merge pull request | Merger
 
-Steps 4 and 5 may be repeated as needed until the Reviewer is completely satisfied. The following section provides further details on required checks and suggested guidelines.
+Steps 4 and 5 may be repeated as needed until the Reviewer is completely satisfied. The following section provides further details on the required checks and suggested guidelines.
+
+# Reporting Issues
+
+### Before you do anything
+**Can you reproduce the issue?**
+Try to reproduce your bug using a recent version of ARC, to see whether it has already been fixed or not.
+**Has someone already reported this issue?**
+Check the [[Issues page|https://github.com/ReactionMechanismGenerator/ARC/issues]] to see if your bug has already been reported, or the feature requested. If you are unsure whether a bug has already been reported, you should report the bug.
+
+### Quick recommendations
+- **Be precise**
+- Explain how to reproduce the problem
+- Include a minimal input file / API example that reproduces the problem
+- Include (the relevant part of) the output file
 
 # Pull Requests (PRs)
 The primary method to contribute to the ARC codebase is via pull requests. Once a contributor has developed new features or fixes and wishes to merge them into the official codebase, they may create a pull request on GitHub to merge their changes into the master branch.
@@ -91,4 +105,4 @@ Remember to import the `warnings` package in the file you are adding the warning
 
 This deprecation warning serves as a reminder for people who use this method to mention, on GitHub, that they are potentially deprecating an important functionality for you, which can be the start of a conversation to find the optimum way to improve the code, which could involve refactoring the code, still deprecating the code, or leaving the code as is.
 
-If no one raises issue with the change after 6 months, someone can make a pull request removing the method/functionality.
+If no one raises an issue with the change after 6 months, someone can make a pull request removing the method/functionality.
