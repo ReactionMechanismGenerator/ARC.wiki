@@ -16,7 +16,7 @@
 31. Implement an algorithm that uses the information of unsuccessful conformers (when a rotor scan finds a lower conformer) and comes up with guesses of what the global minimum could be
 
 ### Documentation
-1. Add standalone tools
+1. Add tutorials (https://www.divio.com/blog/documentation/)
 2. Add ARC's logic with a workflow image of calculation order
 
 ### Rotors
