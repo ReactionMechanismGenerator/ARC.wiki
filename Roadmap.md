@@ -35,6 +35,12 @@
 2. input and submit files
 3. Functional server tests
 
+### New job order
+1. conformers FF -> opt conf level -> sp conf level (DLPNO)
+2. A wiser selection of lowest confs by energy (imipramine case)
+3. for TSs, start w/ the lowest conf, if a site isn't accesible (no rate could be calculated), try using another conf rated by energy
+4. Ideally, we'd like all(!) confs up to a certain E_threshold for the stereo algorithm
+
 ### Reactions
 1. Add dummy RMG families in ARC with templates only (for atom mapping)
 2. Reaction atom mapping: 2D (Matt) and 3D (Duminda)
