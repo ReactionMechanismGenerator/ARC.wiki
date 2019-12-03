@@ -14,6 +14,7 @@
 29. Transform the xyz attributes to an array form, also consider isotopes
 30. A species should have a .rmg_mol attribute which is a list with b_mol, s_mol, and mol_list, and a .rd_mol
 31. Implement an algorithm that uses the information of unsuccessful conformers (when a rotor scan finds a lower conformer) and comes up with guesses of what the global minimum could be
+32. Support Force Fields and semi-empirical methods in Gaussian (shouldn't confuse with a composite method, here, too, there's no basis set)
 
 ### Documentation
 1. Add tutorials (https://www.divio.com/blog/documentation/)
