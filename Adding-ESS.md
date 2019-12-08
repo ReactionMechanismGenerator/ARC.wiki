@@ -9,4 +9,4 @@
 * In settings.py modify global_ess_settings, levels_ess, input_filename, output_filename
 * In job/trsh.py modify determine_ess_status(), trsh_ess_job(), trsh_conformer_isomorphism()
 * In main.py modify determine_ess_settings()
-* In parser modify: parse_frequencies, parse_xyz_from_file, parse_dipole_moment, parse_polarizability
+* In parser modify: parse_frequencies, parse_xyz_from_file, parse_dipole_moment, parse_polarizability, parse_normal_displacement_modes
