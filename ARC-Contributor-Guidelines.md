@@ -1,8 +1,8 @@
 # Introduction
-The purpose of this document is to formalize the guidelines for contributing to ARC. ARC is an open source project built and maintained by a team of developers. Anyone can contribute to ARC, whether to the code, documentation, or general ideas.
+The purpose of this document is to formalize the guidelines for contributing to ARC. ARC is an open-source project built and maintained by a team of developers. Anyone can contribute to ARC, whether to the code, documentation, or general ideas.
 
 # Contributing
-For new developers, the best way to start contributing is by reviewing pull requests. This will help you become more familiar with the codebase and the process of making changes. Another good idea is to start by writing unit-tests for relatively simple functions, contributing towards increasing the code coverage.
+For new developers, the best way to start contributing is by reviewing pull requests. This will help you become more familiar with the codebase and the process of making changes. Another good idea is to start by writing unit-tests for relatively simple functions, contributing toward increasing the code coverage.
 
 The general process and responsibilities for submitting contributions are summarized in the following table. The person making the changes and pull request is the **Author**, and the person providing feedback on the pull request is the **Reviewer**. Once the pull request has been approved by the Reviewer, then the request can then be merged. The **Merger** can be anyone with push permissions to the master branch, aside from the Author. New Mergers can be nominated and approved by the committee of **project owners**.
 
@@ -47,7 +47,7 @@ The pull request should not reduce code coverage by unit tests, which is checked
 Aside from the mandatory requirements, there are a number of other guidelines to ensure that the pull request process proceeds smoothly.
 
 ### Before making a pull request:
-- For big changes/features, the Author should first propose the changes before proceeding, either at a meeting or online (GitHub, Slack, email,), and get approval from the developers that the implementation approach is beneficial for ARC and compatible with code organization design.
+- For big changes/features, the Author should first propose the changes before proceeding, either at a meeting or online (GitHub, Slack, email,), and get approval from the developers that the implementation approach is beneficial for ARC and compatible with the code organization design.
 - The Author should make sure that the changes are sufficiently polished and tested before making the pull request. 
 
 ### Preparing a pull request:
@@ -77,7 +77,7 @@ We try to adhere to the [[Google Style Python Docstrings|https://sphinxcontrib-n
 ### Reviewing a pull request:
 - New contributors are encouraged to review pull requests to gain experience. Depending on the complexity of the changes, a second review by a more experienced contributor might be necessary.
 - At least one other contributor must review and approve the pull request. If there are multiple authors, the pull request should be reviewed by a non-author, if possible.
-- Any interested person should also contribute to discussion regarding a pull request. They are encouraged to contribute within a reasonable time-frame, but also have the right to request additional time for discussion.
+- Any interested person should also contribute to the discussion regarding a pull request. They are encouraged to contribute within a reasonable time-frame, but also have the right to request additional time for discussion.
 - Reviewer checklist:
     - Does the code work?
     - Does the code make sense?
@@ -103,6 +103,6 @@ warnings.warn('The option save_file is no longer supported '
 
 Remember to import the `warnings` package in the file you are adding the warning to.
 
-This deprecation warning serves as a reminder for people who use this method to mention, on GitHub, that they are potentially deprecating an important functionality for you, which can be the start of a conversation to find the optimum way to improve the code, which could involve refactoring the code, still deprecating the code, or leaving the code as is.
+This deprecation warning serves as a reminder for people who use this method to mention, on GitHub, that they are potentially deprecating an important functionality for you, which can be the start of a conversation to find the optimum way to improve the code, which could involve refactoring the code, still deprecating the code, or leaving the code as-is.
 
 If no one raises an issue with the change after 6 months, someone can make a pull request removing the method/functionality.
