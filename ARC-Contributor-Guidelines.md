@@ -2,7 +2,7 @@
 The purpose of this document is to formalize the guidelines for contributing to ARC. ARC is an open source project built and maintained by a team of developers. Anyone can contribute to ARC, whether to the code, documentation, or general ideas.
 
 # Contributing
-For new developers, the best way to start contributing is by reviewing pull requests. This will help you become more familiar with the codebase and the process of making changes.
+For new developers, the best way to start contributing is by reviewing pull requests. This will help you become more familiar with the codebase and the process of making changes. Another good idea is to start by writing unit-tests for relatively simple functions, contributing towards increasing the code coverage.
 
 The general process and responsibilities for submitting contributions are summarized in the following table. The person making the changes and pull request is the **Author**, and the person providing feedback on the pull request is the **Reviewer**. Once the pull request has been approved by the Reviewer, then the request can then be merged. The **Merger** can be anyone with push permissions to the master branch, aside from the Author. New Mergers can be nominated and approved by the committee of **project owners**.
 
