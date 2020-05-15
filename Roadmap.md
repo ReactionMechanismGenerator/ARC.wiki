@@ -45,7 +45,7 @@
 
 ### Reactions
 1. Add dummy RMG families in ARC with templates only (for atom mapping)
-2. Reaction atom mapping: 2D (Matt) and 3D (Duminda)
+2. Reaction atom mapping: https://chemrxiv.org/articles/Unsupervised_Attention-Guided_Atom-Mapping/12298559
 3. Implement QST2 in G, DEGSM, NEB, KinBot
 4. Barrierless CVTST
 5. QChem FSM: http://www.q-chem.com/qchem-website/manual/qchem43_manual/sect-approx_hess.html
@@ -54,7 +54,7 @@
 8. NEB: https://www.scm.com/doc/Tutorials/ADF/Transition_State_with_ASE.html, https://wiki.fysik.dtu.dk/ase/ase/neb.html, https://wiki.fysik.dtu.dk/ase/tutorials/neb/idpp.html#idpp-tutorial. `ts` in TeraChem calls NEB
 9. TS: check normal displacement modes (code by Colin)
 10. IRC check
-11. Clone and compile GSM automatically in ARC on selected server.
+11. Clone and compile GSM automatically in ARC on a selected server, or implement pyGSM.
 12. If a species rotor scan finds a better conformer, make new TS guesses from it (keep old ones for comparison)
 13. Preserve non-reacting sites' chirality in a reaction (this might mean creating a duplicate species, since it could also be the product in a different reaction with different chirality). Important for double-ended TS guess methods. See for example: `CNC1C2CCN(C1C)CC2 + HO2` <=> `CNC1C2CCN([C]1C)CC2 + H2O2`
 14. Add VTST, see e.g., http://akrmys.com/gpop/refmVtst.html
