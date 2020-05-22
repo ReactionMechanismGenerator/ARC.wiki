@@ -16,7 +16,7 @@
 31. Implement an algorithm that uses the information of unsuccessful conformers (when a rotor scan finds a lower conformer) and comes up with guesses of what the global minimum could be
 32. Support Force Fields and semi-empirical methods in Gaussian (shouldn't confuse with a composite method, here, too, there's no basis set)
 33. zmat conf improvement: probably no need for zmat comparisons, criteria to consolidate confs: if FF energy and either dmat is identical or atomType dmat is identical.
-34. XTB for conformers, see CREST that does conformational searching (https://xtb-docs.readthedocs.io/en/latest/contents.html#). XTZ is also implemented in Entos QM which should be free for academic use, but perhaps it's better to use the standalone version.
+34. XTB for conformers, see CREST that does conformational searching (https://xtb-docs.readthedocs.io/en/latest/contents.html#). XTB is also implemented in Entos QM which should be free for academic use, but perhaps it's better to use the standalone version.
 
 ### Documentation
 1. Add tutorials (https://www.divio.com/blog/documentation/)
