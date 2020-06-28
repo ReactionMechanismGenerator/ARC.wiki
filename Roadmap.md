@@ -94,3 +94,4 @@
 3. NetworkX: https://networkx.github.io/
 4. pygal: http://www.pygal.org/en/stable/
 5. Add binders once psi4 is integrated
+6. Consider MultirefPredict, https://github.com/hjkgrp/MultirefPredict
