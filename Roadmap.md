@@ -1,5 +1,5 @@
 ### General
-1. output citations of all relevant external code used per species/rxn
+1. output citations of all relevant external code used per species/rxn (see CiteSoft Py)
 2. save S2 and T1 in the final project info file.
 8. If S2 is high, use rohf (but then don't use SCF=QC in Gaussian for troubleshooting, use `USE=L506` instead: http://gaussian.com/scf/)
 10. How to troubleshoot a wrong number of imaginary frequencies in a TS? Just try a different guess?
