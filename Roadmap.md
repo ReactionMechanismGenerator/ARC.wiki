@@ -95,3 +95,4 @@
 4. pygal: http://www.pygal.org/en/stable/
 5. Add binders once psi4 is integrated
 6. Consider MultirefPredict, https://github.com/hjkgrp/MultirefPredict
+7. Train FOrce Fields, see https://github.com/andrewkleinschmidt/AROMODEL
