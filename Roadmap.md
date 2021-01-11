@@ -73,6 +73,7 @@
 4. Add Orca, [TeraChem](https://mtzweb.stanford.edu/research/quantum-chemistry-gpus), psi4, Torsion-drive
 7. Implement Mark Payne's suggestion of first running freq and reading the Hess before optimizing a TS in QChem
 8. Certain functionals in QChem don't have parallelization of Hessians, so freq jobs are slow. We might be able to speed it up using `IDERIV` set to ` (instead of 2)
+9. CBS extrapolation, user script, [eg here](https://pubs.acs.org/doi/abs/10.1021/jp210722w)
 
 ### Servers
 2. trsh rmg server
