@@ -7,7 +7,7 @@
 13. Limit the number of times a job type is spawned per species
 15. Visualize the imaginary frequency of TSs
 16. If an opt job required troubleshooting, apply the same trsh for the fine opt as well
-18. Relax TS troubleshooting, check if diameter is now larger
+18. Relax TS troubleshooting, check if the diameter is now larger
 26. Find the lowest barrier of a molecule (helpful for judging stability and most likely degradation pathway). See Maeda's work (Adeel's mentor, Japan) GRRM
 27. Organize scheduler and Job into smaller functions with tests.
 28. Make a separate troubleshooting module, relocate to Job
@@ -17,7 +17,7 @@
 32. Support Force Fields and semi-empirical methods in Gaussian (shouldn't confuse with a composite method, here, too, there's no basis set)
 33. zmat conf improvement: probably no need for zmat comparisons, criteria to consolidate confs: if FF energy and either dmat is identical or atomType dmat is identical.
 34. XTB for conformers, see CREST that does conformational searching (https://xtb-docs.readthedocs.io/en/latest/contents.html#). XTB is also implemented in Entos QM which should be free for academic use, but perhaps it's better to use the standalone version.
-35. Use joblib for parallelisation: https://joblib.readthedocs.io/en/latest/
+35. Use joblib for parallelization: https://joblib.readthedocs.io/en/latest/
 
 ### Documentation
 1. Add tutorials (https://www.divio.com/blog/documentation/)
@@ -42,7 +42,7 @@
 ### New job order
 1. conformers FF -> opt conf level -> sp conf level (DLPNO)
 2. A wiser selection of lowest confs by energy (imipramine case)
-3. For TSs, start w/ the lowest conf selected at the sp level, if a site isn't accesible (no rate could be calculated), try using another conf rated by energy.
+3. For TSs, start w/ the lowest conf selected at the sp level, if a site isn't accessible (no rate could be calculated), try using another conf rated by energy.
 4. Ideally, we'd like all(!) confs up to a certain E_threshold for the stereo algorithm
 
 ### Reactions
@@ -98,4 +98,5 @@
 4. pygal: http://www.pygal.org/en/stable/
 5. Add binders once psi4 is integrated
 6. Consider MultirefPredict, https://github.com/hjkgrp/MultirefPredict
-7. Train FOrce Fields, see https://github.com/andrewkleinschmidt/AROMODEL
+7. Train Force Fields, see https://github.com/andrewkleinschmidt/AROMODEL
+8. GH Actions: https://autobencoder.com/2020-08-24-conda-actions/
