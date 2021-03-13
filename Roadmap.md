@@ -100,4 +100,4 @@
 5. Add binders once psi4 is integrated
 6. Consider MultirefPredict, https://github.com/hjkgrp/MultirefPredict
 7. Train Force Fields, see https://github.com/andrewkleinschmidt/AROMODEL
-8. GH Actions: https://autobencoder.com/2020-08-24-conda-actions/
+8. Analyze IRC: https://github.com/xiaoruiDong/RDMC/blob/main/ipython/Analyze%20scan%26irc%20jobs.ipynb
