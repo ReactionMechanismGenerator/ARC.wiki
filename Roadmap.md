@@ -101,3 +101,4 @@
 6. Consider MultirefPredict, https://github.com/hjkgrp/MultirefPredict
 7. Train Force Fields, see https://github.com/andrewkleinschmidt/AROMODEL
 8. Analyze IRC: https://github.com/xiaoruiDong/RDMC/blob/main/ipython/Analyze%20scan%26irc%20jobs.ipynb
+9. Support HEAT: https://aip.scitation.org/doi/full/10.1063/1.5095937
