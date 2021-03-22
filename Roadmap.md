@@ -50,6 +50,7 @@
 2. Reaction atom mapping: https://chemrxiv.org/articles/Unsupervised_Attention-Guided_Atom-Mapping/12298559
 3. Implement QST2 in G, DEGSM, NEB, KinBot, Copenhagen (https://chemrxiv.org/articles/Fast_and_Automatic_Estimation_of_Transition_State_Structures_Using_Tight_Binding_Quantum_Chemical_Calculations/12600443/1)
 4. Barrierless CVTST
+5. https://onlinelibrary.wiley.com/doi/epdf/10.1002/jcc.25370
 5. QChem FSM: http://www.q-chem.com/qchem-website/manual/qchem43_manual/sect-approx_hess.html
 6. QChem IRC: http://www.q-chem.com/qchem-website/manual/qchem44_manual/sec-IRC.html
 7. Auto-generate all H-abs conformational guesses for a TS using brute force
