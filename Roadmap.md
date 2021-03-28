@@ -103,3 +103,4 @@
 7. Train Force Fields, see https://github.com/andrewkleinschmidt/AROMODEL
 8. Analyze IRC: https://github.com/xiaoruiDong/RDMC/blob/main/ipython/Analyze%20scan%26irc%20jobs.ipynb
 9. Support HEAT: https://aip.scitation.org/doi/full/10.1063/1.5095937
+10. Additional method for atom mapping: DockRMSD - https://doi.org/10.1186/s13321-019-0362-7
